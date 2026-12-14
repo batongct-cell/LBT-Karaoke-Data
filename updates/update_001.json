@@ -126,3 +126,677 @@
     "genre": "Bolero",
     "lyricExcerpt": "",
     "tone": "Nam"
+  },
+  {
+    "code": "LBT-0517",
+    "title": "Thành Phố Mưa Bay",
+    "singer": "Lệ Quyên",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0518",
+    "title": "Buồn Làm Chi Em Ơi",
+    "singer": "Hoài Lâm",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0519",
+    "title": "Không Phải Tại Chúng Mình",
+    "singer": "Chế Linh, Thanh Tuyền",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Song ca"
+  },
+  {
+    "code": "LBT-0520",
+    "title": "Lời Đắng Cuộc Tình",
+    "singer": "Đan Nguyên",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0521",
+    "title": "Khổ Tâm",
+    "singer": "Phương Anh",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0522",
+    "title": "Yêu Một Mình",
+    "singer": "Tuấn Vũ",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0523",
+    "title": "Lúa Mùa Duyên Thắm",
+    "singer": "Phi Nhung, Mạnh Quỳnh",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Song ca"
+  },
+  {
+    "code": "LBT-0524",
+    "title": "Ngoại Tôi",
+    "singer": "Đan Trường",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0525",
+    "title": "Làm Dâu Xứ Lạ",
+    "singer": "Hương Lan",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0526",
+    "title": "Người Đến Sau",
+    "singer": "Đan Nguyên",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0527",
+    "title": "Anh Về Miền Tây",
+    "singer": "Dương Ngọc Thái",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0528",
+    "title": "Vườn Tao Ngộ",
+    "singer": "Chế Linh, Thanh Tuyền",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Song ca"
+  },
+  {
+    "code": "LBT-0529",
+    "title": "Kẻ Ở Miền Xa",
+    "singer": "Trường Vũ",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0530",
+    "title": "Sao Em Nỡ Vội Lấy Chồng",
+    "singer": "Dương Hồng Loan, Lê Sang",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Song ca"
+  },
+  {
+    "code": "LBT-0531",
+    "title": "Chuyện Giàn Thiên Lý",
+    "singer": "Như Quỳnh",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0532",
+    "title": "Hái Hoa Rừng Tặng Em",
+    "singer": "Chế Linh, Thanh Tuyền",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Song ca"
+  },
+  {
+    "code": "LBT-0533",
+    "title": "Lá Thư Đô Thị",
+    "singer": "Chế Linh",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0534",
+    "title": "Thiệp Hồng Báo Tin",
+    "singer": "Quang Lê",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0535",
+    "title": "Cô Láng Giềng",
+    "singer": "Quang Lê",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0536",
+    "title": "Đời Tôi Cô Đơn",
+    "singer": "Đan Nguyên",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0537",
+    "title": "Duyên Con Gái",
+    "singer": "Phi Nhung",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0538",
+    "title": "Tiếng Đàn Chiều",
+    "singer": "Chế Linh",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0539",
+    "title": "Nhạt Nắng",
+    "singer": "Yến Ly",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0540",
+    "title": "Ngày Vui Qua Mau",
+    "singer": "Tuấn Vũ",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0541",
+    "title": "Ngoại Ô Buồn",
+    "singer": "Trường Vũ",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0542",
+    "title": "Xin Làm Người Xa Lạ",
+    "singer": "Lệ Quyên",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0543",
+    "title": "Trăng Về Thôn Dã",
+    "singer": "Hương Lan",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0544",
+    "title": "Rừng Lá Thấp",
+    "singer": "Chế Linh",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0545",
+    "title": "Hai Mùa Mưa",
+    "singer": "Lưu Ánh Loan, Đoàn Minh",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Song ca"
+  },
+  {
+    "code": "LBT-0546",
+    "title": "Trăng Tàn Trên Hè Phố",
+    "singer": "Tuấn Vũ",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0547",
+    "title": "Giấc Ngủ Cô Đơn",
+    "singer": "Đan Nguyên",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0548",
+    "title": "Những Đồi Hoa Sim",
+    "singer": "Tuấn Dũng",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0549",
+    "title": "Đa Tạ",
+    "singer": "Anh Việt Thu",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0550",
+    "title": "Anh Hãy Về Đi",
+    "singer": "Phúc Cảnh, Mai Đình",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Song ca"
+  },
+  {
+    "code": "LBT-0551",
+    "title": "Cho Người Vào Cuộc Chiến",
+    "singer": "Hoàng Thuận, Ý Linh",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Song ca"
+  },
+  {
+    "code": "LBT-0552",
+    "title": "Chuyến Xe Ba Người",
+    "singer": "Tiết Duy Hòa",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0553",
+    "title": "Từ Đó Em Buồn",
+    "singer": "Tiểu Thúy",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0554",
+    "title": "Nếu Hai Đứa Mình",
+    "singer": "Chế Linh, Thanh Tuyền",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Song ca"
+  },
+  {
+    "code": "LBT-0555",
+    "title": "Hồn Trinh Nữ",
+    "singer": "Hương Lan",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0556",
+    "title": "Thà Giết Người Yêu",
+    "singer": "Quang Trường",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0557",
+    "title": "Nhớ Người Yêu",
+    "singer": "Hoàng Thuận, Thúy Hằng",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Song ca"
+  },
+  {
+    "code": "LBT-0558",
+    "title": "Sao Lòng Còn Thương",
+    "singer": "Cẩm Loan",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0559",
+    "title": "Đêm Mưa Ngoại Ô",
+    "singer": "Đoàn Minh",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0560",
+    "title": "Sương Lạnh Chiều Đông",
+    "singer": "Tuấn Vũ",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0561",
+    "title": "Biết Nói Gì Đây",
+    "singer": "Giao Linh",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0562",
+    "title": "Ngại Ngùng",
+    "singer": "Quang Dũng",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0563",
+    "title": "Chiều Cuối Tuần",
+    "singer": "Trúc Phương",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0564",
+    "title": "Nửa Đêm Ngoài Phố",
+    "singer": "Trường Vũ",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0565",
+    "title": "Nắng Chiều",
+    "singer": "Lệ Quyên",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0566",
+    "title": "Nỗi Buồn Hoa Phượng",
+    "singer": "Phi Nhung",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0567",
+    "title": "Người Giàu Cũng Khóc",
+    "singer": "Trường Vũ",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0568",
+    "title": "Chuyện Ba Mùa Mưa",
+    "singer": "Khả Tú",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0569",
+    "title": "Mất Nhau Rồi",
+    "singer": "Cẩm Ly",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0570",
+    "title": "Phút Cuối",
+    "singer": "Quang Minh",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0571",
+    "title": "Nắng Lên Xóm Nghèo",
+    "singer": "Cẩm Ly, Quốc Đại",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Song ca"
+  },
+  {
+    "code": "LBT-0572",
+    "title": "Dạ Khúc Cho Tình Nhân",
+    "singer": "Đàm Vĩnh Hưng",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0573",
+    "title": "Nhớ Nhau Hoài",
+    "singer": "Cẩm Ly",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0574",
+    "title": "Ba Tháng Tạ Từ",
+    "singer": "Đàm Vĩnh Hưng",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0575",
+    "title": "Ngọn Trúc Đào",
+    "singer": "Lệ Quyên",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0576",
+    "title": "Phượng Buồn",
+    "singer": "Cẩm Ly, Đàm Vĩnh Hưng",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Song ca"
+  },
+  {
+    "code": "LBT-0577",
+    "title": "Nhà Anh Nhà Em",
+    "singer": "Mạnh Quỳnh, Như Quỳnh",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Song ca"
+  },
+  {
+    "code": "LBT-0578",
+    "title": "Tàu Đêm Năm Cũ",
+    "singer": "Hương Lan",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0579",
+    "title": "Con Tim Lãng Quên",
+    "singer": "Việt Quang",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0580",
+    "title": "Trả Tôi Về",
+    "singer": "Chế Linh",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0581",
+    "title": "Chuyến Đò Vĩ Tuyến",
+    "singer": "Chế Linh",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0582",
+    "title": "Tình Chết Theo Mùa Đông",
+    "singer": "Tuấn Vũ",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0583",
+    "title": "Mùa Mưa Đi Qua",
+    "singer": "Hương Lan",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0584",
+    "title": "Đêm Buồn Nhớ Mẹ",
+    "singer": "Phi Nhung",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0585",
+    "title": "Lỡ Chuyến Đò Tình",
+    "singer": "Dương Ngọc Thái",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0586",
+    "title": "Người Mang Tâm Sự",
+    "singer": "Chế Linh",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0587",
+    "title": "Tình Bằng Hữu",
+    "singer": "Mạnh Quỳnh",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0588",
+    "title": "Mưa Đêm Ngoại Ô",
+    "singer": "Hương Lan",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0589",
+    "title": "Đêm Tàn Bến Ngự",
+    "singer": "Hương Lan",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0590",
+    "title": "Tình Khúc Chiều Mưa",
+    "singer": "Tuấn Vũ",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0591",
+    "title": "Chuyện Tình Hoa Pensée",
+    "singer": "Như Quỳnh",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0592",
+    "title": "Tình Yêu Cách Trở",
+    "singer": "Lưu Ánh Loan, Đoàn Minh",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Song ca"
+  },
+  {
+    "code": "LBT-0593",
+    "title": "Trăn Trở Về Đêm",
+    "singer": "Đan Nguyên",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0594",
+    "title": "Phận Tơ Tằm",
+    "singer": "Hương Lan",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0595",
+    "title": "Hạ Nhớ",
+    "singer": "Giao Linh",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0596",
+    "title": "Tà Áo Đêm Noel",
+    "singer": "Tuấn Vũ",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0597",
+    "title": "Mười Năm Tình Cũ",
+    "singer": "Quang Dũng",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0598",
+    "title": "Hai Vì Sao Lạc",
+    "singer": "Anh Việt Thu",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0599",
+    "title": "Trúc Đào",
+    "singer": "Như Quỳnh",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0600",
+    "title": "Ân Tình Đà Lạt",
+    "singer": "Lệ Quyên",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  }
+]
