@@ -1,0 +1,4002 @@
+[
+  {
+    "code": "LBT-0001",
+    "title": "Duyên Phận",
+    "singer": "Như Quỳnh",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0002",
+    "title": "Vùng Lá Me Bay",
+    "singer": "Như Quỳnh",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0003",
+    "title": "Sầu Tím Thiệp Hồng",
+    "singer": "Quang Lê, Lệ Quyên",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Song ca"
+  },
+  {
+    "code": "LBT-0004",
+    "title": "Về Đâu Mái Tóc Người Thương",
+    "singer": "Quang Lê",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0005",
+    "title": "Đắp Mộ Cuộc Tình",
+    "singer": "Đan Nguyên",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0006",
+    "title": "Lại Nhớ Người Yêu",
+    "singer": "Đan Nguyên",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0007",
+    "title": "Chuyện Hoa Sim",
+    "singer": "Như Quỳnh",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0008",
+    "title": "Thành Phố Buồn",
+    "singer": "Chế Linh",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0009",
+    "title": "Thói Đời",
+    "singer": "Chế Linh",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0010",
+    "title": "Túy Ca",
+    "singer": "Chế Linh",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0011",
+    "title": "Giã Từ",
+    "singer": "Đàm Vĩnh Hưng",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0012",
+    "title": "Biển Tình",
+    "singer": "Đàm Vĩnh Hưng",
+    "genre": "Trữ tình",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0013",
+    "title": "Dạ Cổ Hoài Lang",
+    "singer": "Phi Nhung",
+    "genre": "Dân ca & Quê hương",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0014",
+    "title": "Bông Điên Điển",
+    "singer": "Phi Nhung",
+    "genre": "Dân ca & Quê hương",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0015",
+    "title": "Áo Mới Cà Mau",
+    "singer": "Phi Nhung",
+    "genre": "Dân ca & Quê hương",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0016",
+    "title": "Chim Trắng Mồ Côi",
+    "singer": "Đan Trường, Cẩm Ly",
+    "genre": "Dân ca & Quê hương",
+    "lyricExcerpt": "",
+    "tone": "Song ca"
+  },
+  {
+    "code": "LBT-0017",
+    "title": "Tình Quê Miền Tây",
+    "singer": "Đan Trường",
+    "genre": "Dân ca & Quê hương",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0018",
+    "title": "Còn Thương Rau Đắng Mọc Sau Hè",
+    "singer": "Hương Lan",
+    "genre": "Dân ca & Quê hương",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0019",
+    "title": "Sa Mưa Giông",
+    "singer": "Hương Lan",
+    "genre": "Dân ca & Quê hương",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0020",
+    "title": "Cắt Đôi Nỗi Sầu",
+    "singer": "Tăng Duy Tân",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0021",
+    "title": "Bên Trên Tầng Lầu",
+    "singer": "Tăng Duy Tân",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0022",
+    "title": "Nơi Này Có Anh",
+    "singer": "Sơn Tùng M-TP",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0023",
+    "title": "Lạc Trôi",
+    "singer": "Sơn Tùng M-TP",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0024",
+    "title": "Cơn Mưa Ngang Qua",
+    "singer": "Sơn Tùng M-TP",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0025",
+    "title": "Ngày Mai Người Ta Lấy Chồng",
+    "singer": "Thành Đạt",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0026",
+    "title": "Khóa Ly Biệt",
+    "singer": "Anh Tú",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0027",
+    "title": "Hơn Cả Yêu",
+    "singer": "Đức Phúc",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0028",
+    "title": "Ánh Nắng Của Anh",
+    "singer": "Đức Phúc",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0029",
+    "title": "Sóng Gió",
+    "singer": "Jack, K-ICM",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0030",
+    "title": "Bạc Phận",
+    "singer": "Jack, K-ICM",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0031",
+    "title": "Ước Gì",
+    "singer": "Mỹ Tâm",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0032",
+    "title": "Họa Mi Tóc Nâu",
+    "singer": "Mỹ Tâm",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0033",
+    "title": "Đúng Cũng Thành Sai",
+    "singer": "Mỹ Tâm",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0034",
+    "title": "Kiếp Đỏ Đen",
+    "singer": "Duy Mạnh",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0035",
+    "title": "Hãy Về Đây Bên Anh",
+    "singer": "Duy Mạnh",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0036",
+    "title": "Vầng Trăng Khóc",
+    "singer": "Nhật Tinh Anh, Khánh Ngọc",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Song ca"
+  },
+  {
+    "code": "LBT-0037",
+    "title": "Tình Yêu Mang Theo",
+    "singer": "Nhật Tinh Anh",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0038",
+    "title": "Chiếc Khăn Gió Ấm",
+    "singer": "Khánh Phương",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0039",
+    "title": "Cầu Vồng Khuyết",
+    "singer": "Tuấn Hưng",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0040",
+    "title": "Nắm Lấy Tay Anh",
+    "singer": "Tuấn Hưng",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0041",
+    "title": "Diễm Xưa",
+    "singer": "Khánh Ly",
+    "genre": "Nhạc Trịnh",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0042",
+    "title": "Cát Bụi",
+    "singer": "Khánh Ly",
+    "genre": "Nhạc Trịnh",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0043",
+    "title": "Hạ Trắng",
+    "singer": "Khánh Ly",
+    "genre": "Nhạc Trịnh",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0044",
+    "title": "Riêng Một Góc Trời",
+    "singer": "Tuấn Ngọc",
+    "genre": "Nhạc Trịnh",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0045",
+    "title": "Niệm Khúc Cuối",
+    "singer": "Tuấn Ngọc",
+    "genre": "Nhạc Trịnh",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0046",
+    "title": "Trống Cơm (Remix)",
+    "singer": "SOOBIN, Tự Long, Cường Seven",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Tốp ca"
+  },
+  {
+    "code": "LBT-0047",
+    "title": "Thủy Triều (Remix)",
+    "singer": "Quang Hùng MasterD",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0048",
+    "title": "See Tình (Remix)",
+    "singer": "Hoàng Thùy Linh",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0049",
+    "title": "Để Mị Nói Cho Mà Nghe",
+    "singer": "Hoàng Thùy Linh",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0050",
+    "title": "60 Năm Cuộc Đời (Remix)",
+    "singer": "Y Vân",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0051",
+    "title": "Đất Nước Trọn Niềm Vui",
+    "singer": "Tạ Minh Tâm",
+    "genre": "Nhạc cách mạng",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0052",
+    "title": "Trường Sơn Đông Trường Sơn Tây",
+    "singer": "Thu Hiền, Trung Đức",
+    "genre": "Nhạc cách mạng",
+    "lyricExcerpt": "",
+    "tone": "Song ca"
+  },
+  {
+    "code": "LBT-0053",
+    "title": "Giai Điệu Tổ Quốc",
+    "singer": "Trọng Tấn",
+    "genre": "Nhạc cách mạng",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0054",
+    "title": "Ánh Trăng Nói Hộ Lòng Tôi",
+    "singer": "Đặng Lệ Quân",
+    "genre": "Nhạc Hoa Lời Việt",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0055",
+    "title": "Bến Thượng Hải",
+    "singer": "Nguyễn Hưng",
+    "genre": "Nhạc Hoa Lời Việt",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0056",
+    "title": "Kiếp Ve Sầu",
+    "singer": "Đan Trường",
+    "genre": "Nhạc Hoa Lời Việt",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0057",
+    "title": "Tình Đơn Phương",
+    "singer": "Lam Trường",
+    "genre": "Nhạc Hoa Lời Việt",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0058",
+    "title": "Mưa Phi Trường",
+    "singer": "Lam Trường",
+    "genre": "Nhạc Hoa Lời Việt",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0059",
+    "title": "Chúc Mừng Sinh Nhật",
+    "singer": "Phan Đinh Tùng",
+    "genre": "Thiếu Nhi & Lễ Hội",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0060",
+    "title": "Khúc Hát Mừng Sinh Nhật",
+    "singer": "Phan Đinh Tùng",
+    "genre": "Thiếu Nhi & Lễ Hội",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0061",
+    "title": "Cát Bụi Cuộc Đời",
+    "singer": "Trường Vũ",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0062",
+    "title": "Đường Tím Bằng Lăng",
+    "singer": "Quang Linh",
+    "genre": "Trữ tình",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0063",
+    "title": "Hoa Trinh Nữ",
+    "singer": "Phương Anh",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0064",
+    "title": "Nếu Chúng Mình Cách Trở",
+    "singer": "Đan Nguyên",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0065",
+    "title": "Hai Lối Mộng",
+    "singer": "Quang Lê",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0066",
+    "title": "Đồi Thông Hai Mộ",
+    "singer": "Mạnh Quỳnh",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0067",
+    "title": "Lá Thư Trần Thế",
+    "singer": "Chế Linh",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0068",
+    "title": "Con Đường Xưa Em Đi",
+    "singer": "Chế Linh, Thanh Tuyền",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Song ca"
+  },
+  {
+    "code": "LBT-0069",
+    "title": "Sương Trắng Miền Quê Ngoại",
+    "singer": "Như Quỳnh",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0070",
+    "title": "Mưa Rừng",
+    "singer": "Hương Lan",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0071",
+    "title": "Chuyến Đò Không Em",
+    "singer": "Quang Lê",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0072",
+    "title": "Đêm Buồn Tỉnh Lẻ",
+    "singer": "Chế Linh",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0073",
+    "title": "Tình Đời",
+    "singer": "Chế Linh",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0074",
+    "title": "Tình Nghèo Có Nhau",
+    "singer": "Mạnh Quỳnh, Phi Nhung",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Song ca"
+  },
+  {
+    "code": "LBT-0075",
+    "title": "Lâu Đài Tình Ái",
+    "singer": "Đàm Vĩnh Hưng",
+    "genre": "Trữ tình",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0076",
+    "title": "Xin Gọi Nhau Là Cố Nhân",
+    "singer": "Chế Linh",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0077",
+    "title": "Ngày Xuân Vui Cưới",
+    "singer": "Hương Lan",
+    "genre": "Dân ca & Quê hương",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0078",
+    "title": "Mùa Xuân Của Mẹ",
+    "singer": "Quang Lê",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0079",
+    "title": "Xuân Này Con Không Về",
+    "singer": "Quang Lê",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0080",
+    "title": "Đón Xuân Này Nhớ Xuân Xưa",
+    "singer": "Như Quỳnh",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0081",
+    "title": "Câu Chuyện Đầu Năm",
+    "singer": "Quang Lê",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0082",
+    "title": "Hoa Cài Mái Tóc",
+    "singer": "Đan Nguyên",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0083",
+    "title": "Tình Yêu Trả Lại Trăng Sao",
+    "singer": "Mạnh Quỳnh",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0084",
+    "title": "Chuyện Tình Không Dĩ Vãng",
+    "singer": "Như Quỳnh",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0085",
+    "title": "Đêm Tâm Sự",
+    "singer": "Chế Linh",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0086",
+    "title": "Đêm Lang Thang",
+    "singer": "Đan Nguyên",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0087",
+    "title": "Đêm Buồn Phố Thị",
+    "singer": "Quang Lê",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0088",
+    "title": "Phận Gái Thuyền Quyên",
+    "singer": "Phi Nhung",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0089",
+    "title": "Mười Năm Tái Ngộ",
+    "singer": "Quang Lê",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0090",
+    "title": "Nhẫn Cỏ Cho Em",
+    "singer": "Mạnh Quỳnh",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0091",
+    "title": "Đường Về Hai Thôn",
+    "singer": "Hương Lan",
+    "genre": "Dân ca & Quê hương",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0092",
+    "title": "Qua Cơn Mê",
+    "singer": "Trường Vũ",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0093",
+    "title": "Tình Bơ Vơ",
+    "singer": "Đan Nguyên",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0094",
+    "title": "Đừng Nói Xa Nhau",
+    "singer": "Chế Linh, Thanh Tuyền",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Song ca"
+  },
+  {
+    "code": "LBT-0095",
+    "title": "Đôi Ngả Chia Ly",
+    "singer": "Chế Linh",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0096",
+    "title": "Sầu Lẻ Bóng",
+    "singer": "Lệ Quyên",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0097",
+    "title": "Chuyện Tình Lan Và Điệp",
+    "singer": "Mạnh Quỳnh",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0098",
+    "title": "Hoa Nở Về Đêm",
+    "singer": "Quang Lê",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0099",
+    "title": "Tâm Sự Đời Tôi",
+    "singer": "Phương Anh",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0100",
+    "title": "Tình Có Như Không",
+    "singer": "Trường Vũ",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0101",
+    "title": "Tình Yêu Cách Biệt",
+    "singer": "Đan Nguyên",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0102",
+    "title": "Đêm Cuối",
+    "singer": "Chế Linh",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0103",
+    "title": "Đường Xưa Lối Cũ",
+    "singer": "Hương Lan",
+    "genre": "Trữ tình",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0104",
+    "title": "Mưa Nửa Đêm",
+    "singer": "Trường Vũ",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0105",
+    "title": "Mưa Qua Phố Vắng",
+    "singer": "Như Quỳnh",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0106",
+    "title": "Đêm Gành Hào Nghe Điệu Hoài Lang",
+    "singer": "Cẩm Ly",
+    "genre": "Dân ca & Quê hương",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0107",
+    "title": "Còn Thương Rau Đắng Mọc Sau Hè",
+    "singer": "Phi Nhung",
+    "genre": "Dân ca & Quê hương",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0108",
+    "title": "Vọng Cổ Buồn",
+    "singer": "Phi Nhung",
+    "genre": "Dân ca & Quê hương",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0109",
+    "title": "Lý Cây Bông",
+    "singer": "Dân ca Nam Bộ",
+    "genre": "Dân ca & Quê hương",
+    "lyricExcerpt": "",
+    "tone": "Song ca"
+  },
+  {
+    "code": "LBT-0110",
+    "title": "Lý Ngựa Ô",
+    "singer": "Dân ca Việt Nam",
+    "genre": "Dân ca & Quê hương",
+    "lyricExcerpt": "",
+    "tone": "Song ca"
+  },
+  {
+    "code": "LBT-0111",
+    "title": "Bèo Dạt Mây Trôi",
+    "singer": "Anh Thơ",
+    "genre": "Dân ca & Quê hương",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0112",
+    "title": "Người Ơi Người Ở Đừng Về",
+    "singer": "Anh Thơ",
+    "genre": "Dân ca & Quê hương",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0113",
+    "title": "Qua Cầu Gió Bay",
+    "singer": "Dân ca Quan Họ",
+    "genre": "Dân ca & Quê hương",
+    "lyricExcerpt": "",
+    "tone": "Song ca"
+  },
+  {
+    "code": "LBT-0114",
+    "title": "Trống Cơm",
+    "singer": "Dân ca Việt Nam",
+    "genre": "Dân ca & Quê hương",
+    "lyricExcerpt": "",
+    "tone": "Song ca"
+  },
+  {
+    "code": "LBT-0115",
+    "title": "Cây Trúc Xinh",
+    "singer": "Dân ca Quan Họ",
+    "genre": "Dân ca & Quê hương",
+    "lyricExcerpt": "",
+    "tone": "Song ca"
+  },
+  {
+    "code": "LBT-0116",
+    "title": "Inh Lả Ơi",
+    "singer": "Dân ca Tây Bắc",
+    "genre": "Dân ca & Quê hương",
+    "lyricExcerpt": "",
+    "tone": "Song ca"
+  },
+  {
+    "code": "LBT-0117",
+    "title": "Đi Cấy",
+    "singer": "Dân ca Thanh Hóa",
+    "genre": "Dân ca & Quê hương",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0118",
+    "title": "Cò Lả",
+    "singer": "Dân ca Bắc Bộ",
+    "genre": "Dân ca & Quê hương",
+    "lyricExcerpt": "",
+    "tone": "Song ca"
+  },
+  {
+    "code": "LBT-0119",
+    "title": "Ru Con Nam Bộ",
+    "singer": "Hương Lan",
+    "genre": "Dân ca & Quê hương",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0120",
+    "title": "Lý Đất Giồng",
+    "singer": "Cẩm Ly",
+    "genre": "Dân ca & Quê hương",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0121",
+    "title": "Em Đi Trên Cỏ Non",
+    "singer": "Cẩm Ly",
+    "genre": "Dân ca & Quê hương",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0122",
+    "title": "Chim Trắng Mồ Côi",
+    "singer": "Cẩm Ly, Đan Trường",
+    "genre": "Dân ca & Quê hương",
+    "lyricExcerpt": "",
+    "tone": "Song ca"
+  },
+  {
+    "code": "LBT-0123",
+    "title": "Thương Quá Việt Nam",
+    "singer": "Quang Linh",
+    "genre": "Dân ca & Quê hương",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0124",
+    "title": "Quê Hương",
+    "singer": "Trọng Tấn",
+    "genre": "Dân ca & Quê hương",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0125",
+    "title": "Tình Ta Biển Bạc Đồng Xanh",
+    "singer": "Anh Thơ, Trọng Tấn",
+    "genre": "Dân ca & Quê hương",
+    "lyricExcerpt": "",
+    "tone": "Song ca"
+  },
+  {
+    "code": "LBT-0126",
+    "title": "Gửi Em Ở Cuối Sông Hồng",
+    "singer": "Thu Hiền, Trung Đức",
+    "genre": "Dân ca & Quê hương",
+    "lyricExcerpt": "",
+    "tone": "Song ca"
+  },
+  {
+    "code": "LBT-0127",
+    "title": "Một Khúc Tâm Tình Của Người Hà Tĩnh",
+    "singer": "Anh Thơ",
+    "genre": "Dân ca & Quê hương",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0128",
+    "title": "Hà Tĩnh Quê Ơi",
+    "singer": "Trọng Tấn",
+    "genre": "Dân ca & Quê hương",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0129",
+    "title": "Câu Hò Bên Bờ Hiền Lương",
+    "singer": "Thu Hiền",
+    "genre": "Dân ca & Quê hương",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0130",
+    "title": "Tàu Anh Qua Núi",
+    "singer": "Anh Thơ",
+    "genre": "Dân ca & Quê hương",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0131",
+    "title": "Tiến Về Sài Gòn",
+    "singer": "Tốp ca",
+    "genre": "Nhạc cách mạng",
+    "lyricExcerpt": "",
+    "tone": "Song ca"
+  },
+  {
+    "code": "LBT-0132",
+    "title": "Mùa Xuân Trên Thành Phố Hồ Chí Minh",
+    "singer": "Tam ca",
+    "genre": "Nhạc cách mạng",
+    "lyricExcerpt": "",
+    "tone": "Song ca"
+  },
+  {
+    "code": "LBT-0133",
+    "title": "Bài Ca Đất Phương Nam",
+    "singer": "Đan Trường",
+    "genre": "Dân ca & Quê hương",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0134",
+    "title": "Hát Về Cây Lúa Hôm Nay",
+    "singer": "Trọng Tấn",
+    "genre": "Nhạc cách mạng",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0135",
+    "title": "Tình Ca Tây Bắc",
+    "singer": "Anh Thơ",
+    "genre": "Nhạc cách mạng",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0136",
+    "title": "Trường Sơn Đông Trường Sơn Tây",
+    "singer": "Trọng Tấn, Anh Thơ",
+    "genre": "Nhạc cách mạng",
+    "lyricExcerpt": "",
+    "tone": "Song ca"
+  },
+  {
+    "code": "LBT-0137",
+    "title": "Cô Gái Mở Đường",
+    "singer": "Tốp ca",
+    "genre": "Nhạc cách mạng",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0138",
+    "title": "Cô Gái Sài Gòn Đi Tải Đạn",
+    "singer": "Tốp ca",
+    "genre": "Nhạc cách mạng",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0139",
+    "title": "Nơi Đảo Xa",
+    "singer": "Trọng Tấn",
+    "genre": "Nhạc cách mạng",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0140",
+    "title": "Gần Lắm Trường Sa",
+    "singer": "Tốp ca",
+    "genre": "Nhạc cách mạng",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0141",
+    "title": "Tổ Quốc Gọi Tên Mình",
+    "singer": "Đan Trường",
+    "genre": "Nhạc cách mạng",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0142",
+    "title": "Việt Nam Ơi",
+    "singer": "Minh Beta",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0143",
+    "title": "Hello Việt Nam",
+    "singer": "Phạm Quỳnh Anh",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0144",
+    "title": "Một Vòng Việt Nam",
+    "singer": "Tùng Dương",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0145",
+    "title": "Viết Tiếp Câu Chuyện Hòa Bình",
+    "singer": "Nguyễn Văn Chung",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0146",
+    "title": "Nối Vòng Tay Lớn",
+    "singer": "Trịnh Công Sơn",
+    "genre": "Nhạc Trịnh",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0147",
+    "title": "Một Cõi Đi Về",
+    "singer": "Khánh Ly",
+    "genre": "Nhạc Trịnh",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0148",
+    "title": "Ru Ta Ngậm Ngùi",
+    "singer": "Khánh Ly",
+    "genre": "Nhạc Trịnh",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0149",
+    "title": "Tuổi Đá Buồn",
+    "singer": "Khánh Ly",
+    "genre": "Nhạc Trịnh",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0150",
+    "title": "Ướt Mi",
+    "singer": "Khánh Ly",
+    "genre": "Nhạc Trịnh",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0151",
+    "title": "Biển Nhớ",
+    "singer": "Khánh Ly",
+    "genre": "Nhạc Trịnh",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0152",
+    "title": "Mưa Hồng",
+    "singer": "Khánh Ly",
+    "genre": "Nhạc Trịnh",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0153",
+    "title": "Để Gió Cuốn Đi",
+    "singer": "Trịnh Công Sơn",
+    "genre": "Nhạc Trịnh",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0154",
+    "title": "Em Còn Nhớ Hay Em Đã Quên",
+    "singer": "Khánh Ly",
+    "genre": "Nhạc Trịnh",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0155",
+    "title": "Tình Nhớ",
+    "singer": "Khánh Ly",
+    "genre": "Nhạc Trịnh",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0156",
+    "title": "Ru Đời Đi Nhé",
+    "singer": "Khánh Ly",
+    "genre": "Nhạc Trịnh",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0157",
+    "title": "Xin Mặt Trời Ngủ Yên",
+    "singer": "Khánh Ly",
+    "genre": "Nhạc Trịnh",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0158",
+    "title": "Chiếc Lá Thu Phai",
+    "singer": "Khánh Ly",
+    "genre": "Nhạc Trịnh",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0159",
+    "title": "Phôi Pha",
+    "singer": "Khánh Ly",
+    "genre": "Nhạc Trịnh",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0160",
+    "title": "Tình Xa",
+    "singer": "Khánh Ly",
+    "genre": "Nhạc Trịnh",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0161",
+    "title": "Như Cánh Vạc Bay",
+    "singer": "Khánh Ly",
+    "genre": "Nhạc Trịnh",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0162",
+    "title": "Đóa Hoa Vô Thường",
+    "singer": "Khánh Ly",
+    "genre": "Nhạc Trịnh",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0163",
+    "title": "Còn Tuổi Nào Cho Em",
+    "singer": "Khánh Ly",
+    "genre": "Nhạc Trịnh",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0164",
+    "title": "Cơn Mưa Tình Yêu",
+    "singer": "Hà Anh Tuấn, Phương Linh",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Song ca"
+  },
+  {
+    "code": "LBT-0165",
+    "title": "Ngày Chung Đôi",
+    "singer": "Văn Mai Hương",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0166",
+    "title": "Nếu Như Anh Đến",
+    "singer": "Văn Mai Hương",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0167",
+    "title": "Chuyện Tình",
+    "singer": "Văn Mai Hương",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0168",
+    "title": "Mình Yêu Nhau Đi",
+    "singer": "Bích Phương",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0169",
+    "title": "Bao Giờ Lấy Chồng",
+    "singer": "Bích Phương",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0170",
+    "title": "Bùa Yêu",
+    "singer": "Bích Phương",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0171",
+    "title": "Đi Đu Đưa Đi",
+    "singer": "Bích Phương",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0172",
+    "title": "Một Cú Lừa",
+    "singer": "Bích Phương",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0173",
+    "title": "Gửi Anh Xa Nhớ",
+    "singer": "Bích Phương",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0174",
+    "title": "Có Khi Nào Rời Xa",
+    "singer": "Bích Phương",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0175",
+    "title": "Em Gái Mưa",
+    "singer": "Hương Tràm",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0176",
+    "title": "Ngốc",
+    "singer": "Hương Tràm",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0177",
+    "title": "Duyên Mình Lỡ",
+    "singer": "Hương Tràm",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0178",
+    "title": "Cho Em Gần Anh Thêm Chút Nữa",
+    "singer": "Hương Tràm",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0179",
+    "title": "Người Từng Yêu Anh Rất Sâu Nặng",
+    "singer": "Hương Tràm",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0180",
+    "title": "Hôm Nay Tôi Buồn",
+    "singer": "Phùng Khánh Linh",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0181",
+    "title": "Hương",
+    "singer": "Văn Mai Hương",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0182",
+    "title": "Cầu Hôn",
+    "singer": "Văn Mai Hương",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0183",
+    "title": "Đại Minh Tinh",
+    "singer": "Văn Mai Hương",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0184",
+    "title": "Ước Mơ Của Mẹ",
+    "singer": "Quân A.P",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0185",
+    "title": "Bông Hoa Đẹp Nhất",
+    "singer": "Quân A.P",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0186",
+    "title": "Ai Là Người Thương Em",
+    "singer": "Quân A.P",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0187",
+    "title": "Lỡ Say Bye Là Bye",
+    "singer": "Lemese",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0188",
+    "title": "Tháng Tư Là Lời Nói Dối Của Em",
+    "singer": "Hà Anh Tuấn",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0189",
+    "title": "Xuân Thì",
+    "singer": "Hà Anh Tuấn",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0190",
+    "title": "Người Tình Mùa Đông",
+    "singer": "Hà Anh Tuấn",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0191",
+    "title": "Tuyết Rơi Mùa Hè",
+    "singer": "Đông Nhi",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0192",
+    "title": "Khúc Giao Mùa",
+    "singer": "Mỹ Linh, Minh Quân",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Song ca"
+  },
+  {
+    "code": "LBT-0193",
+    "title": "Hương Ngọc Lan",
+    "singer": "Mỹ Linh",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0194",
+    "title": "Tóc Ngắn",
+    "singer": "Mỹ Linh",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0195",
+    "title": "Chị Tôi",
+    "singer": "Mỹ Linh",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0196",
+    "title": "Trên Đỉnh Phù Vân",
+    "singer": "Mỹ Linh",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0197",
+    "title": "Nếu Điều Đó Xảy Ra",
+    "singer": "Mỹ Linh",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0198",
+    "title": "Và Tôi Cũng Yêu Em",
+    "singer": "Đức Huy",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0199",
+    "title": "Bay Đi Cánh Chim Biển",
+    "singer": "Đức Huy",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0200",
+    "title": "Và Con Tim Đã Vui Trở Lại",
+    "singer": "Đức Huy",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0201",
+    "title": "Yêu Em Dài Lâu",
+    "singer": "Đức Huy",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0202",
+    "title": "Đường Xa Ướt Mưa",
+    "singer": "Đức Huy",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0203",
+    "title": "Vì Đó Là Em",
+    "singer": "Quang Dũng",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0204",
+    "title": "Còn Ta Với Nồng Nàn",
+    "singer": "Quốc Bảo",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0205",
+    "title": "Tình Thôi Xót Xa",
+    "singer": "Lam Trường",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0206",
+    "title": "Katy Katy",
+    "singer": "Lam Trường",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0207",
+    "title": "Gót Hồng",
+    "singer": "Lam Trường",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0208",
+    "title": "Cho Bạn Cho Tôi",
+    "singer": "Lam Trường",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0209",
+    "title": "Mưa",
+    "singer": "Lam Trường",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0210",
+    "title": "Lời Nguyền",
+    "singer": "Akira Phan",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0211",
+    "title": "Mùa Đông Không Lạnh",
+    "singer": "Akira Phan",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0212",
+    "title": "Đợi Chờ Là Hạnh Phúc",
+    "singer": "Akira Phan",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0213",
+    "title": "Điều Ước Giản Đơn",
+    "singer": "Akira Phan",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0214",
+    "title": "Phai Dấu Cuộc Tình",
+    "singer": "Đan Trường",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0215",
+    "title": "Kiếp Rong Buồn",
+    "singer": "Đan Trường",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0216",
+    "title": "Phong Ba Tình Đời",
+    "singer": "Đan Trường",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0217",
+    "title": "Mãi Mãi Một Tình Yêu",
+    "singer": "Đan Trường",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0218",
+    "title": "Tình Khúc Vàng",
+    "singer": "Đan Trường",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0219",
+    "title": "Một Lần Dang Dở",
+    "singer": "Đan Trường",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0220",
+    "title": "Bước Chân Lẻ Loi",
+    "singer": "Đan Trường",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0221",
+    "title": "Dòng Sông Ly Biệt",
+    "singer": "Đan Trường",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0222",
+    "title": "Không Còn Em",
+    "singer": "Đan Trường",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0223",
+    "title": "Mưa Trên Cuộc Tình",
+    "singer": "Đan Trường",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0224",
+    "title": "Tình Yêu Lung Linh",
+    "singer": "Đan Trường",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0225",
+    "title": "Chờ Trên Tháng Năm",
+    "singer": "Đan Trường",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0226",
+    "title": "Anh Ba Khía",
+    "singer": "Đan Trường",
+    "genre": "Dân ca & Quê hương",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0227",
+    "title": "Người Đi Ngoài Phố",
+    "singer": "Lệ Quyên",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0228",
+    "title": "Sang Ngang",
+    "singer": "Lệ Quyên",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0229",
+    "title": "Đường Tình Đôi Ngả",
+    "singer": "Lệ Quyên",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0230",
+    "title": "Ai Khổ Vì Ai",
+    "singer": "Lệ Quyên",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0231",
+    "title": "Hoa Sứ Nhà Nàng",
+    "singer": "Lệ Quyên",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0232",
+    "title": "Tình Lỡ",
+    "singer": "Lệ Quyên",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0233",
+    "title": "Đêm Cuối",
+    "singer": "Lệ Quyên",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0234",
+    "title": "Phố Đêm",
+    "singer": "Lệ Quyên",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0235",
+    "title": "Chuyến Tàu Hoàng Hôn",
+    "singer": "Lệ Quyên",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0236",
+    "title": "Mưa Trên Phố Huế",
+    "singer": "Lệ Quyên",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0237",
+    "title": "Tình Bơ Vơ",
+    "singer": "Lệ Quyên",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0238",
+    "title": "Đừng Xa Em Đêm Nay",
+    "singer": "Lệ Quyên",
+    "genre": "Trữ tình",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0239",
+    "title": "Nếu Em Được Lựa Chọn",
+    "singer": "Lệ Quyên",
+    "genre": "Trữ tình",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0240",
+    "title": "Giấc Mơ Có Thật",
+    "singer": "Lệ Quyên",
+    "genre": "Trữ tình",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0241",
+    "title": "Thôi Đừng Chiêm Bao",
+    "singer": "Lệ Quyên",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0242",
+    "title": "Vùng Trời Bình Yên",
+    "singer": "Hồ Ngọc Hà",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0243",
+    "title": "Xin Hãy Thứ Tha",
+    "singer": "Hồ Ngọc Hà",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0244",
+    "title": "Tìm Lại Giấc Mơ",
+    "singer": "Hồ Ngọc Hà",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0245",
+    "title": "Cả Một Trời Thương Nhớ",
+    "singer": "Hồ Ngọc Hà",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0246",
+    "title": "Gửi Người Yêu Cũ",
+    "singer": "Hồ Ngọc Hà",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0247",
+    "title": "My Baby",
+    "singer": "Hồ Ngọc Hà",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0248",
+    "title": "Mong Manh Tình Về",
+    "singer": "Hồ Ngọc Hà",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0249",
+    "title": "Vì Em Quá Yêu Anh",
+    "singer": "Hồ Ngọc Hà",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0250",
+    "title": "Anh Cứ Đi Đi",
+    "singer": "Hari Won",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0251",
+    "title": "Hương Đêm Bay Xa",
+    "singer": "Hari Won",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0252",
+    "title": "Yêu Không Hối Hận",
+    "singer": "Hari Won",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0253",
+    "title": "See Tình",
+    "singer": "Hoàng Thùy Linh",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0254",
+    "title": "Kẻ Cắp Gặp Bà Già",
+    "singer": "Hoàng Thùy Linh",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0255",
+    "title": "Duyên Âm",
+    "singer": "Hoàng Thùy Linh",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0256",
+    "title": "Bánh Trôi Nước",
+    "singer": "Hoàng Thùy Linh",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0257",
+    "title": "Gieo Quẻ",
+    "singer": "Hoàng Thùy Linh",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0258",
+    "title": "Em Của Ngày Hôm Qua",
+    "singer": "Sơn Tùng M-TP",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0259",
+    "title": "Chúng Ta Không Thuộc Về Nhau",
+    "singer": "Sơn Tùng M-TP",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0260",
+    "title": "Hãy Trao Cho Anh",
+    "singer": "Sơn Tùng M-TP",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0261",
+    "title": "Muộn Rồi Mà Sao Còn",
+    "singer": "Sơn Tùng M-TP",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0262",
+    "title": "Có Chắc Yêu Là Đây",
+    "singer": "Sơn Tùng M-TP",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0263",
+    "title": "Âm Thầm Bên Em",
+    "singer": "Sơn Tùng M-TP",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0264",
+    "title": "Chạy Ngay Đi",
+    "singer": "Sơn Tùng M-TP",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0265",
+    "title": "Buông Đôi Tay Nhau Ra",
+    "singer": "Sơn Tùng M-TP",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0266",
+    "title": "Một Nhà",
+    "singer": "Da LAB",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0267",
+    "title": "Thanh Xuân",
+    "singer": "Da LAB",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0268",
+    "title": "Gác Lại Âu Lo",
+    "singer": "Da LAB, Miu Lê",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Song ca"
+  },
+  {
+    "code": "LBT-0269",
+    "title": "Bài Ca Tuổi Trẻ",
+    "singer": "Da LAB",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0270",
+    "title": "Từ Ngày Em Đến",
+    "singer": "Da LAB",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0271",
+    "title": "Nước Mắt Em Lau Bằng Tình Yêu Mới",
+    "singer": "Da LAB",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Song ca"
+  },
+  {
+    "code": "LBT-0272",
+    "title": "Thức Giấc",
+    "singer": "Da LAB",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0273",
+    "title": "Nàng Thơ",
+    "singer": "Hoàng Dũng",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0274",
+    "title": "Yếu Đuối",
+    "singer": "Hoàng Dũng",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0275",
+    "title": "Đôi Mươi",
+    "singer": "Hoàng Dũng",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0276",
+    "title": "Chờ Anh Nhé",
+    "singer": "Hoàng Dũng",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0277",
+    "title": "Nép Vào Anh Và Nghe Anh Hát",
+    "singer": "Hoàng Dũng",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0278",
+    "title": "Điều Anh Biết",
+    "singer": "Chi Dân",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0279",
+    "title": "1234",
+    "singer": "Chi Dân",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0280",
+    "title": "Làm Vợ Anh Nhé",
+    "singer": "Chi Dân",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0281",
+    "title": "Người Tôi Yêu",
+    "singer": "Chi Dân",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0282",
+    "title": "Anh Muốn Em Sống Sao",
+    "singer": "Bảo Anh",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0283",
+    "title": "Trái Tim Em Cũng Biết Đau",
+    "singer": "Bảo Anh",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0284",
+    "title": "Sống Xa Anh Chẳng Dễ Dàng",
+    "singer": "Bảo Anh",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0285",
+    "title": "Yêu Một Người Vô Tâm",
+    "singer": "Bảo Anh",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0286",
+    "title": "Ai Khóc Nỗi Đau Này",
+    "singer": "Bảo Anh",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0287",
+    "title": "Rời Bỏ",
+    "singer": "Hòa Minzy",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0288",
+    "title": "Không Thể Cùng Nhau Suốt Kiếp",
+    "singer": "Hòa Minzy",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0289",
+    "title": "Thị Mầu",
+    "singer": "Hòa Minzy",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0290",
+    "title": "Bật Tình Yêu Lên",
+    "singer": "Hòa Minzy",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0291",
+    "title": "Ăn Gì Đây",
+    "singer": "Hòa Minzy",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0292",
+    "title": "Sau Tất Cả",
+    "singer": "Erik",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0293",
+    "title": "Ghen",
+    "singer": "Erik, Min",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Song ca"
+  },
+  {
+    "code": "LBT-0294",
+    "title": "Chạm Đáy Nỗi Đau",
+    "singer": "Erik",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0295",
+    "title": "Có Tất Cả Nhưng Thiếu Anh",
+    "singer": "Erik",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0296",
+    "title": "Em Không Sai Chúng Ta Sai",
+    "singer": "Erik",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0297",
+    "title": "Anh Ơi Ở Lại",
+    "singer": "Chi Pu",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0298",
+    "title": "Đóa Hoa Hồng",
+    "singer": "Chi Pu",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0299",
+    "title": "Từ Hôm Nay",
+    "singer": "Chi Pu",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0300",
+    "title": "Cung Đàn Vỡ Đôi",
+    "singer": "Chi Pu",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0301",
+    "title": "Mặt Trời Của Em",
+    "singer": "Phương Ly, JustaTee",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Song ca"
+  },
+  {
+    "code": "LBT-0302",
+    "title": "Thằng Điên",
+    "singer": "JustaTee, Phương Ly",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Song ca"
+  },
+  {
+    "code": "LBT-0303",
+    "title": "Đã Lỡ Yêu Em Nhiều",
+    "singer": "JustaTee",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0304",
+    "title": "Forever Alone",
+    "singer": "JustaTee",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0305",
+    "title": "Bâng Khuâng",
+    "singer": "JustaTee",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0306",
+    "title": "Đưa Nhau Đi Trốn",
+    "singer": "Đen, Linh Cáo",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Song ca"
+  },
+  {
+    "code": "LBT-0307",
+    "title": "Lối Nhỏ",
+    "singer": "Đen",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0308",
+    "title": "Mang Tiền Về Cho Mẹ",
+    "singer": "Đen, Nguyên Thảo",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Song ca"
+  },
+  {
+    "code": "LBT-0309",
+    "title": "Trốn Tìm",
+    "singer": "Đen, MTV",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0310",
+    "title": "Hai Triệu Năm",
+    "singer": "Đen, Biên",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0311",
+    "title": "Đi Về Nhà",
+    "singer": "Đen, JustaTee",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Song ca"
+  },
+  {
+    "code": "LBT-0312",
+    "title": "Bài Này Chill Phết",
+    "singer": "Đen, MIN",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Song ca"
+  },
+  {
+    "code": "LBT-0313",
+    "title": "Một Triệu Like",
+    "singer": "Đen",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0314",
+    "title": "Anh Đếch Cần Gì Nhiều Ngoài Em",
+    "singer": "Đen, Vũ.",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0315",
+    "title": "Cảm Ơn",
+    "singer": "Đen",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0316",
+    "title": "Bước Qua Mùa Cô Đơn",
+    "singer": "Vũ.",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0317",
+    "title": "Lạ Lùng",
+    "singer": "Vũ.",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0318",
+    "title": "Bước Qua Nhau",
+    "singer": "Vũ.",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0319",
+    "title": "Đông Kiếm Em",
+    "singer": "Vũ.",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0320",
+    "title": "Mùa Mưa Ngâu Nằm Cạnh",
+    "singer": "Vũ.",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0321",
+    "title": "Hành Tinh Song Song",
+    "singer": "Vũ.",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0322",
+    "title": "Chậm Lại",
+    "singer": "Vũ.",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0323",
+    "title": "Có Em",
+    "singer": "Madihu, Low G",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Song ca"
+  },
+  {
+    "code": "LBT-0324",
+    "title": "Vì Anh Đâu Có Biết",
+    "singer": "Madihu",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0325",
+    "title": "Tình Yêu Màu Nắng",
+    "singer": "Đoàn Thúy Trang, BigDaddy",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Song ca"
+  },
+  {
+    "code": "LBT-0326",
+    "title": "Dù Cho Mai Về Sau",
+    "singer": "buitruonglinh",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0327",
+    "title": "Yêu 5",
+    "singer": "Rhymastic",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0328",
+    "title": "Nắng Ấm Xa Dần",
+    "singer": "Sơn Tùng M-TP",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0329",
+    "title": "Cứ Chill Thôi",
+    "singer": "Chillies, Suni Hạ Linh",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Song ca"
+  },
+  {
+    "code": "LBT-0330",
+    "title": "Và Thế Là Hết",
+    "singer": "Chillies",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0331",
+    "title": "Mascara",
+    "singer": "Chillies",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0332",
+    "title": "Nếu Ngày Mai Không Đến",
+    "singer": "Chillies",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0333",
+    "title": "Vùng Ký Ức",
+    "singer": "Chillies",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0334",
+    "title": "Có Em Đời Bỗng Vui",
+    "singer": "Chillies",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0335",
+    "title": "Tầng Mây Thứ 8",
+    "singer": "Tăng Duy Tân",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0336",
+    "title": "Dạ Vũ",
+    "singer": "Tăng Duy Tân",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0337",
+    "title": "Ngây Thơ",
+    "singer": "Tăng Duy Tân, Phương Ly",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Song ca"
+  },
+  {
+    "code": "LBT-0338",
+    "title": "Một Ngàn Nỗi Đau",
+    "singer": "Văn Mai Hương",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0339",
+    "title": "Ngày Đầu Tiên",
+    "singer": "Đức Phúc",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0340",
+    "title": "Yêu Được Không",
+    "singer": "Đức Phúc",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0341",
+    "title": "Ta Còn Yêu Nhau",
+    "singer": "Đức Phúc",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0342",
+    "title": "Hết Thương Cạn Nhớ",
+    "singer": "Đức Phúc",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0343",
+    "title": "Người Ơi Người Ở Đừng Về",
+    "singer": "Đức Phúc",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0344",
+    "title": "Ngày Mai Em Đi",
+    "singer": "Lê Hiếu",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0345",
+    "title": "Con Đường Màu Xanh",
+    "singer": "Lê Hiếu",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0346",
+    "title": "Vài Lần Đón Đưa",
+    "singer": "Lê Hiếu",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0347",
+    "title": "Ngày Mai",
+    "singer": "Tóc Tiên",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0348",
+    "title": "Có Ai Thương Em Như Anh",
+    "singer": "Tóc Tiên",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0349",
+    "title": "Em Không Là Duy Nhất",
+    "singer": "Tóc Tiên",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0350",
+    "title": "Phút Giây Tuyệt Vời",
+    "singer": "Tóc Tiên",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0351",
+    "title": "Ngày Tận Thế",
+    "singer": "Tóc Tiên",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0352",
+    "title": "Cô Đơn Trên Sofa",
+    "singer": "Hồ Ngọc Hà",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0353",
+    "title": "Gặp Nhưng Không Ở Lại",
+    "singer": "Hiền Hồ",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0354",
+    "title": "Rồi Người Thương Cũng Hóa Người Dưng",
+    "singer": "Hiền Hồ",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0355",
+    "title": "Có Như Không Có",
+    "singer": "Hiền Hồ",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0356",
+    "title": "Đừng Nói Tôi Điên",
+    "singer": "Hiền Hồ",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0357",
+    "title": "Đừng Ai Nhắc Về Anh Ấy",
+    "singer": "Trà My Idol",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0358",
+    "title": "Cần Một Lý Do",
+    "singer": "Trà My Idol",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0359",
+    "title": "Ngày Hôm Qua Đã Từng",
+    "singer": "Trà My Idol",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0360",
+    "title": "Một Ngày Mùa Đông",
+    "singer": "Bằng Kiều",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0361",
+    "title": "Trái Tim Bên Lề",
+    "singer": "Bằng Kiều",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0362",
+    "title": "Nơi Tình Yêu Bắt Đầu",
+    "singer": "Bằng Kiều",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0363",
+    "title": "Cơn Mưa Băng Giá",
+    "singer": "Bằng Kiều",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0364",
+    "title": "Để Nhớ Một Thời Ta Đã Yêu",
+    "singer": "Bằng Kiều",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0365",
+    "title": "Linh Hồn Đã Mất",
+    "singer": "Bằng Kiều",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0366",
+    "title": "Nếu Điều Đó Xảy Ra",
+    "singer": "Bằng Kiều",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0367",
+    "title": "Chuyện Tình Yêu",
+    "singer": "Bằng Kiều",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0368",
+    "title": "Tình Khúc Mùa Đông",
+    "singer": "Bằng Kiều",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0369",
+    "title": "Mưa Trên Ngày Tháng Đó",
+    "singer": "Bằng Kiều",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0370",
+    "title": "Tình Yêu Không Có Lỗi",
+    "singer": "Đan Trường",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0371",
+    "title": "Tình Đơn Côi",
+    "singer": "Đan Trường",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0372",
+    "title": "Đi Về Nơi Xa",
+    "singer": "Đan Trường",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0373",
+    "title": "Tình Đã Bay Xa",
+    "singer": "Đan Trường",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0374",
+    "title": "Tình Yêu Và Giọt Nước Mắt",
+    "singer": "Đan Trường",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0375",
+    "title": "Chờ Một Tiếng Yêu",
+    "singer": "Đan Trường",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0376",
+    "title": "Ngôi Sao Bay",
+    "singer": "Đan Trường",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0377",
+    "title": "Tình Yêu Diệu Kỳ",
+    "singer": "Đan Trường",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0378",
+    "title": "Mưa Trên Phố Huế",
+    "singer": "Quang Lê",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0379",
+    "title": "Đập Vỡ Cây Đàn",
+    "singer": "Quang Lê",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0380",
+    "title": "Căn Nhà Màu Tím",
+    "singer": "Quang Lê, Lệ Quyên",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Song ca"
+  },
+  {
+    "code": "LBT-0381",
+    "title": "Đôi Mắt Người Xưa",
+    "singer": "Quang Lê",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0382",
+    "title": "Đường Tình Đôi Ngả",
+    "singer": "Quang Lê",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0383",
+    "title": "Chuyện Tình Người Đan Áo",
+    "singer": "Quang Lê",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0384",
+    "title": "Đêm Buồn Tỉnh Lẻ",
+    "singer": "Quang Lê",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0385",
+    "title": "Thương Về Miền Trung",
+    "singer": "Quang Lê",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0386",
+    "title": "Tình Bơ Vơ",
+    "singer": "Quang Lê",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0387",
+    "title": "Tình Yêu Trả Lại Trăng Sao",
+    "singer": "Quang Lê",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0388",
+    "title": "Ai Cho Tôi Tình Yêu",
+    "singer": "Quang Lê",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0389",
+    "title": "Đêm Tâm Sự",
+    "singer": "Quang Lê",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0390",
+    "title": "Chuyện Hẹn Hò",
+    "singer": "Quang Lê",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0391",
+    "title": "Đừng Nói Xa Nhau",
+    "singer": "Quang Lê, Mai Thiên Vân",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Song ca"
+  },
+  {
+    "code": "LBT-0392",
+    "title": "Mưa Đêm Tỉnh Nhỏ",
+    "singer": "Quang Lê",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0393",
+    "title": "Phố Đêm",
+    "singer": "Quang Lê",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0394",
+    "title": "Sầu Lẻ Bóng",
+    "singer": "Mạnh Quỳnh",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0395",
+    "title": "Chuyện Tình Không Dĩ Vãng",
+    "singer": "Mạnh Quỳnh",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0396",
+    "title": "Đường Tím Bằng Lăng",
+    "singer": "Mạnh Quỳnh, Phi Nhung",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Song ca"
+  },
+  {
+    "code": "LBT-0397",
+    "title": "Hai Đứa Giận Nhau",
+    "singer": "Mạnh Quỳnh, Phi Nhung",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Song ca"
+  },
+  {
+    "code": "LBT-0398",
+    "title": "Tình Đẹp Mùa Chôm Chôm",
+    "singer": "Mạnh Quỳnh, Phi Nhung",
+    "genre": "Bolero",
+    "lyricExcerpt": "",
+    "tone": "Song ca"
+  },
+  {
+    "code": "LBT-0399",
+    "title": "Lý Chim Quyên",
+    "singer": "Phi Nhung",
+    "genre": "Dân ca & Quê hương",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0400",
+    "title": "Phải Lòng Con Gái Bến Tre",
+    "singer": "Phi Nhung",
+    "genre": "Dân ca & Quê hương",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0401",
+    "title": "Bông Bí Vàng",
+    "singer": "Phi Nhung",
+    "genre": "Dân ca & Quê hương",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0402",
+    "title": "Con Gái Miền Tây",
+    "singer": "Phi Nhung",
+    "genre": "Dân ca & Quê hương",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0403",
+    "title": "Thương Lắm Mình Ơi",
+    "singer": "Phi Nhung",
+    "genre": "Dân ca & Quê hương",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0404",
+    "title": "Sông Quê",
+    "singer": "Phi Nhung, Mạnh Quỳnh",
+    "genre": "Dân ca & Quê hương",
+    "lyricExcerpt": "",
+    "tone": "Song ca"
+  },
+  {
+    "code": "LBT-0405",
+    "title": "Ru Lại Câu Hò",
+    "singer": "Phi Nhung",
+    "genre": "Dân ca & Quê hương",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0406",
+    "title": "Tình Đất Đỏ Miền Đông",
+    "singer": "Phi Nhung",
+    "genre": "Dân ca & Quê hương",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0407",
+    "title": "Chiều Lên Bản Thượng",
+    "singer": "Phi Nhung",
+    "genre": "Dân ca & Quê hương",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0408",
+    "title": "Đường Về Miền Tây",
+    "singer": "Cẩm Ly",
+    "genre": "Dân ca & Quê hương",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0409",
+    "title": "Em Gái Miền Tây",
+    "singer": "Cẩm Ly",
+    "genre": "Dân ca & Quê hương",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0410",
+    "title": "Thương Thầm",
+    "singer": "Cẩm Ly",
+    "genre": "Dân ca & Quê hương",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0411",
+    "title": "Bến Đò Chiều Mưa",
+    "singer": "Cẩm Ly",
+    "genre": "Dân ca & Quê hương",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0412",
+    "title": "Mưa Chiều Miền Trung",
+    "singer": "Cẩm Ly",
+    "genre": "Dân ca & Quê hương",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0413",
+    "title": "Nỗi Buồn Chim Sáo",
+    "singer": "Cẩm Ly",
+    "genre": "Dân ca & Quê hương",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0414",
+    "title": "Tình Cờ Gặp Nhau",
+    "singer": "Cẩm Ly, Đan Trường",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Song ca"
+  },
+  {
+    "code": "LBT-0415",
+    "title": "Nếu Phôi Pha Ngày Mai",
+    "singer": "Cẩm Ly",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0416",
+    "title": "Người Về Cuối Phố",
+    "singer": "Cẩm Ly",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0417",
+    "title": "Bờ Bến Lạ",
+    "singer": "Cẩm Ly",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0418",
+    "title": "Mưa Bụi",
+    "singer": "Cẩm Ly",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0419",
+    "title": "Chim Sáo Ngày Xưa",
+    "singer": "Cẩm Ly",
+    "genre": "Dân ca & Quê hương",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0420",
+    "title": "Lý Ngựa Ô",
+    "singer": "Cẩm Ly",
+    "genre": "Dân ca & Quê hương",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0421",
+    "title": "Tình Yêu Mong Manh",
+    "singer": "Cẩm Ly",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0422",
+    "title": "Thương Nhớ Người Dưng",
+    "singer": "Cẩm Ly",
+    "genre": "Dân ca & Quê hương",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0423",
+    "title": "Cô Thắm Về Làng",
+    "singer": "Phương Mỹ Chi",
+    "genre": "Dân ca & Quê hương",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0424",
+    "title": "Quê Em Mùa Nước Lũ",
+    "singer": "Phương Mỹ Chi",
+    "genre": "Dân ca & Quê hương",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0425",
+    "title": "Áo Mới Cà Mau",
+    "singer": "Phương Mỹ Chi",
+    "genre": "Dân ca & Quê hương",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0426",
+    "title": "Nỗi Buồn Mẹ Tôi",
+    "singer": "Phương Mỹ Chi",
+    "genre": "Dân ca & Quê hương",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0427",
+    "title": "Chờ Người",
+    "singer": "Phương Mỹ Chi",
+    "genre": "Dân ca & Quê hương",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0428",
+    "title": "Gánh Chèo",
+    "singer": "Phương Mỹ Chi",
+    "genre": "Dân ca & Quê hương",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0429",
+    "title": "Mùa Xuân Của Mẹ",
+    "singer": "Phương Mỹ Chi",
+    "genre": "Dân ca & Quê hương",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0430",
+    "title": "Mưa Chiều Miền Trung",
+    "singer": "Phương Mỹ Chi",
+    "genre": "Dân ca & Quê hương",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0431",
+    "title": "Về Nghe Mẹ Ru",
+    "singer": "Phương Mỹ Chi",
+    "genre": "Dân ca & Quê hương",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0432",
+    "title": "Bài Ca Đất Phương Nam",
+    "singer": "Phương Mỹ Chi",
+    "genre": "Dân ca & Quê hương",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0433",
+    "title": "Mãi Mãi",
+    "singer": "Lam Trường",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0434",
+    "title": "Tình Yêu Tôi Hát",
+    "singer": "Lam Trường",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0435",
+    "title": "Con Đường Tình Yêu",
+    "singer": "Lam Trường",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0436",
+    "title": "Lời Của Gió",
+    "singer": "Lam Trường",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0437",
+    "title": "Cơn Mưa Tình Yêu",
+    "singer": "Mỹ Tâm",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0438",
+    "title": "Dường Như Ta Đã",
+    "singer": "Mỹ Tâm",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0439",
+    "title": "Tóc Nâu Môi Trầm",
+    "singer": "Mỹ Tâm",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0440",
+    "title": "Giấc Mơ Muôn Màu",
+    "singer": "Mỹ Tâm",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0441",
+    "title": "Hát Với Dòng Sông",
+    "singer": "Mỹ Tâm",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0442",
+    "title": "Đừng Hỏi Em",
+    "singer": "Mỹ Tâm",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0443",
+    "title": "Người Hãy Quên Em Đi",
+    "singer": "Mỹ Tâm",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0444",
+    "title": "Chuyện Như Chưa Bắt Đầu",
+    "singer": "Mỹ Tâm",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0445",
+    "title": "Nếu Anh Đi",
+    "singer": "Mỹ Tâm",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0446",
+    "title": "Nơi Mình Dừng Chân",
+    "singer": "Mỹ Tâm",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0447",
+    "title": "Anh Thì Không",
+    "singer": "Mỹ Tâm",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0448",
+    "title": "Vì Em Tất Cả",
+    "singer": "Mỹ Tâm",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0449",
+    "title": "Hẹn Ước Từ Hư Vô",
+    "singer": "Mỹ Tâm",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0450",
+    "title": "Cây Đàn Sinh Viên",
+    "singer": "Mỹ Tâm",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0451",
+    "title": "Nụ Hôn Bất Ngờ",
+    "singer": "Mỹ Tâm",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0452",
+    "title": "Vì Sao",
+    "singer": "Mỹ Tâm",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0453",
+    "title": "Dấu Mưa",
+    "singer": "Trung Quân",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0454",
+    "title": "Gọi Mưa",
+    "singer": "Trung Quân",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0455",
+    "title": "Chưa Bao Giờ",
+    "singer": "Trung Quân",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0456",
+    "title": "Trót Yêu",
+    "singer": "Trung Quân",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0457",
+    "title": "Tình Nào Không Như Tình Đầu",
+    "singer": "Trung Quân",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0458",
+    "title": "Thả",
+    "singer": "Trung Quân",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0459",
+    "title": "Ngày Trôi Về Phía Cũ",
+    "singer": "Trung Quân",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0460",
+    "title": "Có Điều Gì Sao Không Nói Cùng Anh",
+    "singer": "Trung Quân",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0461",
+    "title": "Mưa Tháng Sáu",
+    "singer": "Văn Mai Hương",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0462",
+    "title": "Một Ngày Hay Trăm Năm",
+    "singer": "Văn Mai Hương",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0463",
+    "title": "Đốt",
+    "singer": "Văn Mai Hương",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0464",
+    "title": "Lâu Đài Cát",
+    "singer": "Văn Mai Hương",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0465",
+    "title": "Chậm Một Phút",
+    "singer": "Văn Mai Hương",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0466",
+    "title": "Tình Yêu Màu Nắng",
+    "singer": "Đoàn Thúy Trang",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nữ"
+  },
+  {
+    "code": "LBT-0467",
+    "title": "Em Không Quay Về",
+    "singer": "Hoàng Tôn",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0468",
+    "title": "Để Em Rời Xa",
+    "singer": "Hoàng Tôn",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0469",
+    "title": "Nỗi Nhớ Đầy Vơi",
+    "singer": "Noo Phước Thịnh, Hồ Ngọc Hà",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Song ca"
+  },
+  {
+    "code": "LBT-0470",
+    "title": "Gạt Đi Nước Mắt",
+    "singer": "Noo Phước Thịnh",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0471",
+    "title": "Chờ Ngày Mưa Tan",
+    "singer": "Noo Phước Thịnh",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0472",
+    "title": "Cause I Love You",
+    "singer": "Noo Phước Thịnh",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0473",
+    "title": "Mãi Mãi Bên Nhau",
+    "singer": "Noo Phước Thịnh",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0474",
+    "title": "Really Love You",
+    "singer": "Noo Phước Thịnh",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0475",
+    "title": "Đổi Thay",
+    "singer": "Noo Phước Thịnh",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0476",
+    "title": "Lặng Thầm",
+    "singer": "Noo Phước Thịnh",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0477",
+    "title": "Xa Em",
+    "singer": "Noo Phước Thịnh",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0478",
+    "title": "Như Phút Ban Đầu",
+    "singer": "Noo Phước Thịnh",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0479",
+    "title": "Chạm Khẽ Tim Anh Một Chút Thôi",
+    "singer": "Noo Phước Thịnh",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0480",
+    "title": "Thương Em Là Điều Anh Không Thể Ngờ",
+    "singer": "Noo Phước Thịnh",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0481",
+    "title": "Yêu Một Người Sao Buồn Đến Thế",
+    "singer": "Noo Phước Thịnh",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0482",
+    "title": "Tự Tâm",
+    "singer": "Nguyễn Trần Trung Quân",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0483",
+    "title": "Canh Ba",
+    "singer": "Nguyễn Trần Trung Quân",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0484",
+    "title": "Màu Nước Mắt",
+    "singer": "Nguyễn Trần Trung Quân",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0485",
+    "title": "Trong Trí Nhớ Của Anh",
+    "singer": "Nguyễn Trần Trung Quân",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0486",
+    "title": "Duyên",
+    "singer": "Nguyễn Trần Trung Quân",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0487",
+    "title": "Tình Đầu",
+    "singer": "Nguyễn Trần Trung Quân",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0488",
+    "title": "Đừng Như Thói Quen",
+    "singer": "JayKii, Sara Lưu",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Song ca"
+  },
+  {
+    "code": "LBT-0489",
+    "title": "Chiều Hôm Ấy",
+    "singer": "JayKii",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0490",
+    "title": "Sao Em Nỡ",
+    "singer": "JayKii",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0491",
+    "title": "Đừng Như Thói Quen",
+    "singer": "JayKii",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0492",
+    "title": "Yêu Là Tha Thu",
+    "singer": "Only C",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0493",
+    "title": "Đau Để Trưởng Thành",
+    "singer": "Only C",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0494",
+    "title": "Anh Đã Từng",
+    "singer": "Only C",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0495",
+    "title": "Yêu Em",
+    "singer": "Only C",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0496",
+    "title": "Có Lẽ Anh Chưa Từng",
+    "singer": "Only C",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0497",
+    "title": "Mình Là Gì Của Nhau",
+    "singer": "Lou Hoàng",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0498",
+    "title": "Não Cá Vàng",
+    "singer": "Lou Hoàng",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  },
+  {
+    "code": "LBT-0499",
+    "title": "Yêu Một Người Có Lẽ",
+    "singer": "Lou Hoàng, Miu Lê",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Song ca"
+  },
+  {
+    "code": "LBT-0500",
+    "title": "Cảm Giác Lúc Ấy Sẽ Ra Sao",
+    "singer": "Lou Hoàng",
+    "genre": "Nhạc trẻ",
+    "lyricExcerpt": "",
+    "tone": "Nam"
+  }
+]
