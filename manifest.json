@@ -1,0 +1,7 @@
+{
+  "name": "LBT-Karaoke-Lyrics-Data",
+  "version": "1.2",
+  "base_data": "data/karaoke_songs.json",
+  "lyrics_dir": "data/lyrics",
+  "lyrics_template": "data/lyrics/lyrics_template.json"
+}
