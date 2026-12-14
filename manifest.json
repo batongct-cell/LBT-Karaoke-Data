@@ -7,5 +7,10 @@
   "base_data": "data/karaoke_songs.json",
   "lyrics_dir": "data/lyrics",
   "lyrics_template": "data/lyrics/lyrics_template.json",
-  "updates": []
+  "updates": [
+    {
+      "id": "update_001",
+      "file": "updates/update_001.json"
+    }
+  ]
 }
