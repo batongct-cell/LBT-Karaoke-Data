@@ -1,0 +1,1602 @@
+[
+  {
+    "title": "Ta tự hào đi lên! Ơi Việt Nam",
+    "singer": "Quang Thọ",
+    "tone": "Nam",
+    "code": "LBT-1101",
+    "genre": "Nhạc cách mạng",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Tiếng Đàn Ta Lư",
+    "singer": "Đặng Kim Yến",
+    "tone": "Nữ",
+    "code": "LBT-1102",
+    "genre": "Nhạc cách mạng",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Việt nam quê hương tôi",
+    "singer": "Đăng Dương & Trọng Tấn & Việt Hoàn",
+    "tone": "Tốp ca",
+    "code": "LBT-1103",
+    "genre": "Nhạc cách mạng",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Chào anh giải phóng quân, chào mùa xuân đại thắng",
+    "singer": "Anh Thơ",
+    "tone": "Nữ",
+    "code": "LBT-1104",
+    "genre": "Nhạc cách mạng",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Chẳng kẻ thù nào ngăn nổi bước ta đi",
+    "singer": "Thanh Vinh",
+    "tone": "Nữ",
+    "code": "LBT-1105",
+    "genre": "Nhạc cách mạng",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Tháng Ba Tây Nguyên",
+    "singer": "Đăng Dương & Lan Anh",
+    "tone": "Song ca",
+    "code": "LBT-1106",
+    "genre": "Nhạc cách mạng",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Tình ca",
+    "singer": "NSND Quang Thọ",
+    "tone": "Nam",
+    "code": "LBT-1107",
+    "genre": "Nhạc cách mạng",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Bài ca may áo",
+    "singer": "Nhóm Hải Âu",
+    "tone": "Tốp ca",
+    "code": "LBT-1108",
+    "genre": "Nhạc cách mạng",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Qua sông",
+    "singer": "Tốp nữ",
+    "tone": "Tốp ca",
+    "code": "LBT-1109",
+    "genre": "Nhạc cách mạng",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Bão nổi lên rồi",
+    "singer": "Trọng Tấn & Việt Hoàn & Đăng Dương",
+    "tone": "Tốp ca",
+    "code": "LBT-1110",
+    "genre": "Nhạc cách mạng",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Đàn T'rưng",
+    "singer": "Đăng Dương",
+    "tone": "Nam",
+    "code": "LBT-1111",
+    "genre": "Nhạc cách mạng",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Dấu chân phía trước",
+    "singer": "Phạm Thu Hà & Phạm Phương Thảo & Trọng Tấn & Bùi Lê Mận & Vũ Thắng Lợi",
+    "tone": "Tốp ca",
+    "code": "LBT-1112",
+    "genre": "Nhạc cách mạng",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Đường Trường Sơn Xe Anh Qua",
+    "singer": "Đặng Kim Yến",
+    "tone": "Nữ",
+    "code": "LBT-1113",
+    "genre": "Nhạc cách mạng",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Màu hoa đỏ",
+    "singer": "Trọng Tấn",
+    "tone": "Nam",
+    "code": "LBT-1114",
+    "genre": "Nhạc cách mạng",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Đường tôi đi dài theo đất nước",
+    "singer": "NSƯT Tuyết Thanh & NSƯT Thúy Lan",
+    "tone": "Song ca",
+    "code": "LBT-1115",
+    "genre": "Nhạc cách mạng",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Tiếng hát giữa rừng Pác-Bó",
+    "singer": "Phạm Thu Hà & Trọng Tấn & Bùi Lê Mận & Phạm Phương Thảo",
+    "tone": "Tốp ca",
+    "code": "LBT-1116",
+    "genre": "Nhạc cách mạng",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Quảng Bình quê ta ơi",
+    "singer": "NSƯT Thúy Lan & Tốp nam nữ",
+    "tone": "Tốp ca",
+    "code": "LBT-1117",
+    "genre": "Nhạc cách mạng",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Câu hò bên bến Hiền Lương",
+    "singer": "Hương Mơ",
+    "tone": "Nữ",
+    "code": "LBT-1118",
+    "genre": "Nhạc cách mạng",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Chiếc gậy Trường Sơn",
+    "singer": "Đăng Dương",
+    "tone": "Nam",
+    "code": "LBT-1119",
+    "genre": "Nhạc cách mạng",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Như có Bác trong ngày đại thắng",
+    "singer": "Tốp ca nam",
+    "tone": "Tốp ca",
+    "code": "LBT-1120",
+    "genre": "Nhạc cách mạng",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Tình Bác sáng đời ta",
+    "singer": "Phạm Thu Hà & Phạm Phương Thảo & Trọng Tấn & Bùi Lê Mận & Việt Hoàn",
+    "tone": "Tốp ca",
+    "code": "LBT-1121",
+    "genre": "Nhạc cách mạng",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Xuân chiến khu",
+    "singer": "Tốp nữ",
+    "tone": "Tốp ca",
+    "code": "LBT-1122",
+    "genre": "Nhạc cách mạng",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Xa khơi",
+    "singer": "NSND Lê Dung",
+    "tone": "Nữ",
+    "code": "LBT-1123",
+    "genre": "Nhạc cách mạng",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Đường chúng ta đi",
+    "singer": "Đăng Dương & Trọng Tấn & Việt Hoàn",
+    "tone": "Tốp ca",
+    "code": "LBT-1124",
+    "genre": "Nhạc cách mạng",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Người Về Thăm Quê",
+    "singer": "Phạm Thu Hà & Trọng Tấn & Bùi Lê Mận & Phạm Phương Thảo",
+    "tone": "Tốp ca",
+    "code": "LBT-1125",
+    "genre": "Nhạc cách mạng",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Quà tháng năm dâng Bác",
+    "singer": "Phạm Thu Hà & Phạm Phương Thảo & Trọng Tấn & Bùi Lê Mận",
+    "tone": "Tốp ca",
+    "code": "LBT-1126",
+    "genre": "Nhạc cách mạng",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Hành hương về xứ Nghệ",
+    "singer": "Phạm Thu Hà & Trọng Tấn & Bùi Lê Mận & Phạm Phương Thảo",
+    "tone": "Tốp ca",
+    "code": "LBT-1127",
+    "genre": "Nhạc cách mạng",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Hát về Người",
+    "singer": "Phạm Thu Hà & Trọng Tấn & Bùi Lê Mận & Phạm Phương Thảo",
+    "tone": "Tốp ca",
+    "code": "LBT-1128",
+    "genre": "Nhạc cách mạng",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Gửi nắng cho em",
+    "singer": "Đăng Dương",
+    "tone": "Nam",
+    "code": "LBT-1129",
+    "genre": "Nhạc cách mạng",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Người mẹ Làng Sen",
+    "singer": "Phạm Thu Hà & Phạm Phương Thảo & Trọng Tấn & Bùi Lê Mận & Thành Lê",
+    "tone": "Tốp ca",
+    "code": "LBT-1130",
+    "genre": "Nhạc cách mạng",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Sợi Nhớ Sợi Thương",
+    "singer": "Đặng Kim Yến",
+    "tone": "Nữ",
+    "code": "LBT-1131",
+    "genre": "Nhạc cách mạng",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Đêm nghe hát đò đưa nhớ Bác",
+    "singer": "Phạm Thu Hà & Trọng Tấn & Bùi Lê Mận & Phạm Phương Thảo",
+    "tone": "Tốp ca",
+    "code": "LBT-1132",
+    "genre": "Nhạc cách mạng",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Từ Làng Sen",
+    "singer": "Phạm Thu Hà & Phạm Phương Thảo & Trọng Tấn & Bùi Lê Mận & Tân Nhàn",
+    "tone": "Tốp ca",
+    "code": "LBT-1133",
+    "genre": "Nhạc cách mạng",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Ca ngợi Hồ Chủ Tịch",
+    "singer": "Phạm Thu Hà & Phạm Phương Thảo & Trọng Tấn & Bùi Lê Mận & Việt Hoàn",
+    "tone": "Tốp ca",
+    "code": "LBT-1134",
+    "genre": "Nhạc cách mạng",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Hò biển",
+    "singer": "Đăng Dương",
+    "tone": "Nam",
+    "code": "LBT-1135",
+    "genre": "Nhạc cách mạng",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Bác Hồ sống mãi với Tây Nguyên",
+    "singer": "Phạm Thu Hà & Trọng Tấn & Bùi Lê Mận & Phạm Phương Thảo",
+    "tone": "Tốp ca",
+    "code": "LBT-1136",
+    "genre": "Nhạc cách mạng",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Tôi là người thợ lò",
+    "singer": "Đăng Dương",
+    "tone": "Nam",
+    "code": "LBT-1137",
+    "genre": "Nhạc cách mạng",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Tiếng hát từ thành phố mang tên Người",
+    "singer": "Đăng Dương",
+    "tone": "Nam",
+    "code": "LBT-1138",
+    "genre": "Nhạc cách mạng",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Hồ Chí Minh đẹp nhất tên Người",
+    "singer": "Phạm Thu Hà & Phạm Phương Thảo & Trọng Tấn & Bùi Lê Mận & Vũ Thắng Lợi",
+    "tone": "Tốp ca",
+    "code": "LBT-1139",
+    "genre": "Nhạc cách mạng",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Nhớ ngày Bác về thăm quê",
+    "singer": "Phạm Thu Hà & Phạm Phương Thảo & Trọng Tấn & Bùi Lê Mận & Thanh Hoa",
+    "tone": "Tốp ca",
+    "code": "LBT-1140",
+    "genre": "Nhạc cách mạng",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Thăm lại làng Sen",
+    "singer": "Phạm Thu Hà & Phạm Phương Thảo & Trọng Tấn & Bùi Lê Mận & Tân Nhàn",
+    "tone": "Tốp ca",
+    "code": "LBT-1141",
+    "genre": "Nhạc cách mạng",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Hà Nội niềm tin và hy vọng",
+    "singer": "Trọng Tấn & Đăng Dương & Việt Hoàn",
+    "tone": "Tốp ca",
+    "code": "LBT-1142",
+    "genre": "Nhạc cách mạng",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Dâng Người tiếng hát mùa xuân",
+    "singer": "Quang Thọ",
+    "tone": "Nam",
+    "code": "LBT-1143",
+    "genre": "Nhạc cách mạng",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Hà Nội trái tim hồng",
+    "singer": "Mai Hoa",
+    "tone": "Nữ",
+    "code": "LBT-1144",
+    "genre": "Nhạc cách mạng",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Khúc Khải Hoàn",
+    "singer": "Quang Thọ & Ban Ca Đài TNVN",
+    "tone": "Song ca",
+    "code": "LBT-1145",
+    "genre": "Nhạc cách mạng",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Lên Đàng",
+    "singer": "Quang Thọ & Ban Ca Đài TNVN",
+    "tone": "Song ca",
+    "code": "LBT-1146",
+    "genre": "Nhạc cách mạng",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Tiếng Gọi Thanh Niên",
+    "singer": "Quang Thọ & Ban Ca Đài TNVN",
+    "tone": "Song ca",
+    "code": "LBT-1147",
+    "genre": "Nhạc cách mạng",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Xếp Bút Nghiêng",
+    "singer": "Quang Thọ & Ban Ca Đài TNVN",
+    "tone": "Song ca",
+    "code": "LBT-1148",
+    "genre": "Nhạc cách mạng",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Bài Hát Giải Phóng Quân",
+    "singer": "Quang Thọ & Ban Ca Đài TNVN",
+    "tone": "Song ca",
+    "code": "LBT-1149",
+    "genre": "Nhạc cách mạng",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Hội Nghị Diên Hồng",
+    "singer": "Quang Thọ & Ban Ca Đài TNVN",
+    "tone": "Song ca",
+    "code": "LBT-1150",
+    "genre": "Nhạc cách mạng",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Bài Hát Của Thiếu Nữ Việt Nam",
+    "singer": "Quang Thọ & Ban Ca Đài TNVN",
+    "tone": "Song ca",
+    "code": "LBT-1151",
+    "genre": "Nhạc cách mạng",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Bạch Đằng Giang",
+    "singer": "Quang Thọ & Ban Ca Đài TNVN",
+    "tone": "Song ca",
+    "code": "LBT-1152",
+    "genre": "Nhạc cách mạng",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Tình em",
+    "singer": "Đăng Dương",
+    "tone": "Nam",
+    "code": "LBT-1153",
+    "genre": "Nhạc cách mạng",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Tuổi Hai Mươi",
+    "singer": "Quang Thọ & Ban Ca Đài TNVN",
+    "tone": "Song ca",
+    "code": "LBT-1154",
+    "genre": "Nhạc cách mạng",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Gặp nhau trên đỉnh Trường Sơn",
+    "singer": "Quang Thọ",
+    "tone": "Nam",
+    "code": "LBT-1155",
+    "genre": "Nhạc cách mạng",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Bài ca Trường Sơn",
+    "singer": "Quang Thọ",
+    "tone": "Nam",
+    "code": "LBT-1156",
+    "genre": "Nhạc cách mạng",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Chào sông Mã anh hùng",
+    "singer": "Đăng Dương",
+    "tone": "Nam",
+    "code": "LBT-1157",
+    "genre": "Nhạc cách mạng",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Nhánh lan rừng",
+    "singer": "Việt Hoàn",
+    "tone": "Nam",
+    "code": "LBT-1158",
+    "genre": "Nhạc cách mạng",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Hồn tử sĩ",
+    "singer": "Quang Thọ",
+    "tone": "Nam",
+    "code": "LBT-1159",
+    "genre": "Nhạc cách mạng",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Người Chiến Sĩ Ấy",
+    "singer": "Lan Anh & Đăng Dương",
+    "tone": "Song ca",
+    "code": "LBT-1160",
+    "genre": "Nhạc cách mạng",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Gửi Lòng Con Đến Cùng Cha",
+    "singer": "Kim Cúc & Thái Bình",
+    "tone": "Song ca",
+    "code": "LBT-1161",
+    "genre": "Dân ca vùng miền",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Về Bến Sông Xưa",
+    "singer": "Đỗ Linh",
+    "tone": "Nam",
+    "code": "LBT-1162",
+    "genre": "Dân ca vùng miền",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Hương Quê",
+    "singer": "Đỗ Linh & Huyền Tân",
+    "tone": "Song ca",
+    "code": "LBT-1163",
+    "genre": "Dân ca vùng miền",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Bình Minh Quê Biển",
+    "singer": "Huyền Tân",
+    "tone": "Nam",
+    "code": "LBT-1164",
+    "genre": "Dân ca vùng miền",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Hò Đập Lúa",
+    "singer": "Ngọc Thúy & Tốp ca nữ Đoàn ca múa Hải Đăng",
+    "tone": "Tốp ca",
+    "code": "LBT-1165",
+    "genre": "Dân ca vùng miền",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Vui Bốn Mùa",
+    "singer": "Tốp Ca Nam Nữ Nhà Hát Dân Ca Quan Họ Bắc Ninh",
+    "tone": "Tốp ca",
+    "code": "LBT-1166",
+    "genre": "Dân ca vùng miền",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Nhất Ngon Là Mía Lam Điền",
+    "singer": "NS Thanh Quý",
+    "tone": "Nam",
+    "code": "LBT-1167",
+    "genre": "Dân ca vùng miền",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Lý Vọng Phu",
+    "singer": "Tường Vân",
+    "tone": "Nữ",
+    "code": "LBT-1168",
+    "genre": "Dân ca vùng miền",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Tôi Là Con Trai Bắc Ninh",
+    "singer": "Tốp Ca Nam Nữ Nhà Hát Dân Ca Quan Họ Bắc Ninh",
+    "tone": "Tốp ca",
+    "code": "LBT-1169",
+    "genre": "Dân ca vùng miền",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Bạn Tình Ơi",
+    "singer": "NS Đắc Giang",
+    "tone": "Nam",
+    "code": "LBT-1170",
+    "genre": "Dân ca vùng miền",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Lý cây đa",
+    "singer": "Ái Xuân",
+    "tone": "Nam",
+    "code": "LBT-1171",
+    "genre": "Dân ca vùng miền",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Giăng Bao Nhiêu Tuổi Giăng Già",
+    "singer": "Thành Nhân",
+    "tone": "Nữ",
+    "code": "LBT-1172",
+    "genre": "Dân ca vùng miền",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Lý con Sam",
+    "singer": "Như Hảo",
+    "tone": "Nữ",
+    "code": "LBT-1173",
+    "genre": "Dân ca vùng miền",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Lý chiều chiều",
+    "singer": "Bích Phương",
+    "tone": "Nữ",
+    "code": "LBT-1174",
+    "genre": "Dân ca vùng miền",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Tưởng Gần Đến Xa",
+    "singer": "Trung Kiên",
+    "tone": "Nam",
+    "code": "LBT-1175",
+    "genre": "Dân ca vùng miền",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Lý Hoài Nam",
+    "singer": "Thu Hien",
+    "tone": "Nữ",
+    "code": "LBT-1176",
+    "genre": "Dân ca vùng miền",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Mười Nhớ",
+    "singer": "Tốp Ca Nữ Nhà Hát Dân Ca Quan Họ Bắc Ninh",
+    "tone": "Tốp ca",
+    "code": "LBT-1177",
+    "genre": "Dân ca vùng miền",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Lý con sáo sang sông",
+    "singer": "Ngọc Yến",
+    "tone": "Nữ",
+    "code": "LBT-1178",
+    "genre": "Dân ca vùng miền",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Nguyệt Gác Mái Đình",
+    "singer": "Hữu Duy",
+    "tone": "Nam",
+    "code": "LBT-1179",
+    "genre": "Dân ca vùng miền",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Kẻ Bắc Người Nam",
+    "singer": "Tốp Ca Nam Nữ Nhà Hát Dân Ca Quan Họ Bắc Ninh",
+    "tone": "Tốp ca",
+    "code": "LBT-1180",
+    "genre": "Dân ca vùng miền",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Đào Nguyên",
+    "singer": "NSND Thúy Hường",
+    "tone": "Nữ",
+    "code": "LBT-1181",
+    "genre": "Dân ca vùng miền",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Vào Chùa",
+    "singer": "NSND Thuý Cải",
+    "tone": "Nữ",
+    "code": "LBT-1182",
+    "genre": "Dân ca vùng miền",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Cổ Bản",
+    "singer": "Thu Hằng",
+    "tone": "Nữ",
+    "code": "LBT-1183",
+    "genre": "Dân ca vùng miền",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Người Ở Đừng Về",
+    "singer": "Tốp Nam Nữ Nhà Hát Dân Ca Quan Họ Bắc Ninh",
+    "tone": "Tốp ca",
+    "code": "LBT-1184",
+    "genre": "Dân ca vùng miền",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Hầu Văn",
+    "singer": "Thu Hằng",
+    "tone": "Nữ",
+    "code": "LBT-1185",
+    "genre": "Dân ca vùng miền",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "36 Thứ Chim",
+    "singer": "Xuân Mai",
+    "tone": "Nữ",
+    "code": "LBT-1186",
+    "genre": "Dân ca vùng miền",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Lý Tình Tang",
+    "singer": "Mai Lê",
+    "tone": "Nữ",
+    "code": "LBT-1187",
+    "genre": "Dân ca vùng miền",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Tương Tư Khúc",
+    "singer": "Thanh Tâm",
+    "tone": "Nữ",
+    "code": "LBT-1188",
+    "genre": "Dân ca vùng miền",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Hò Mái Nhì- Nam Bình",
+    "singer": "Thanh Tâm",
+    "tone": "Nữ",
+    "code": "LBT-1189",
+    "genre": "Dân ca vùng miền",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Lý Thương Nhau",
+    "singer": "Thanh Thúy",
+    "tone": "Nam",
+    "code": "LBT-1190",
+    "genre": "Dân ca vùng miền",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Lý Giao Duyên",
+    "singer": "Mai Lê",
+    "tone": "Nữ",
+    "code": "LBT-1191",
+    "genre": "Dân ca vùng miền",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Lý Tử Vi",
+    "singer": "Khánh Vân",
+    "tone": "Nữ",
+    "code": "LBT-1192",
+    "genre": "Dân ca vùng miền",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Cổ Bản Dựng",
+    "singer": "Kim Liên",
+    "tone": "Nữ",
+    "code": "LBT-1193",
+    "genre": "Dân ca vùng miền",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Lý qua cầu",
+    "singer": "Bích Phương",
+    "tone": "Nữ",
+    "code": "LBT-1194",
+    "genre": "Dân ca vùng miền",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Đêm Qua Nhớ Bạn",
+    "singer": "Dương Hưng",
+    "tone": "Nam",
+    "code": "LBT-1195",
+    "genre": "Dân ca vùng miền",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Lý Quạ Kêu",
+    "singer": "Thanh Lan",
+    "tone": "Nữ",
+    "code": "LBT-1196",
+    "genre": "Dân ca vùng miền",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Lý Cái Mơn",
+    "singer": "Nghi Nghi",
+    "tone": "Nữ",
+    "code": "LBT-1197",
+    "genre": "Dân ca vùng miền",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Tứ Đại Cảnh",
+    "singer": "Khánh Vân",
+    "tone": "Nữ",
+    "code": "LBT-1198",
+    "genre": "Dân ca vùng miền",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Chầu văn",
+    "singer": "Ái Hoa",
+    "tone": "Nữ",
+    "code": "LBT-1199",
+    "genre": "Dân ca vùng miền",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Lý năm canh",
+    "singer": "Khánh Vân",
+    "tone": "Nữ",
+    "code": "LBT-1200",
+    "genre": "Dân ca vùng miền",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Đường Về Bản",
+    "singer": "Nhà hát Ca Múa Nhạc Dân gian Việt Bắc",
+    "tone": "Tốp ca",
+    "code": "LBT-1201",
+    "genre": "Dân ca các dân tộc",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Ngày Mai Anh Đi",
+    "singer": "Phi Ưng & Đinh Hội",
+    "tone": "Song ca",
+    "code": "LBT-1202",
+    "genre": "Dân ca các dân tộc",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Lập Xuân",
+    "singer": "Xuân Bách",
+    "tone": "Nam",
+    "code": "LBT-1203",
+    "genre": "Dân ca các dân tộc",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Đăm Thơi",
+    "singer": "A Li Việt",
+    "tone": "Nam",
+    "code": "LBT-1204",
+    "genre": "Dân ca các dân tộc",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Tát Nước Đêm Trăng",
+    "singer": "Hà Vy",
+    "tone": "Nữ",
+    "code": "LBT-1205",
+    "genre": "Dân ca các dân tộc",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Cấy Lúa",
+    "singer": "Abubakar & Marigiah",
+    "tone": "Song ca",
+    "code": "LBT-1206",
+    "genre": "Dân ca các dân tộc",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Gọi Anh",
+    "singer": "Thu Hà",
+    "tone": "Nữ",
+    "code": "LBT-1207",
+    "genre": "Dân ca các dân tộc",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Tiếng Chim Khảm Khắc",
+    "singer": "Xuân Bách",
+    "tone": "Nam",
+    "code": "LBT-1208",
+    "genre": "Dân ca các dân tộc",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Mùa Hoa Lê",
+    "singer": "Triệu Thủy Tiên & Bích Hồng",
+    "tone": "Song ca",
+    "code": "LBT-1209",
+    "genre": "Dân ca các dân tộc",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Tiếng Ve Trên Đầu Núi",
+    "singer": "Hồ Văn Ngừ",
+    "tone": "Nam",
+    "code": "LBT-1210",
+    "genre": "Dân ca các dân tộc",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Đi Cắt Lúa",
+    "singer": "Tốp ca Bông Lúa",
+    "tone": "Tốp ca",
+    "code": "LBT-1211",
+    "genre": "Dân ca các dân tộc",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Chiều Chim K-Lang",
+    "singer": "Hồ Văn Ngừ & Hồ Thị Xưm",
+    "tone": "Song ca",
+    "code": "LBT-1212",
+    "genre": "Dân ca các dân tộc",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Buôn Duar Kmăn",
+    "singer": "Y Moan H'Mok & H'Hoa Niê",
+    "tone": "Song ca",
+    "code": "LBT-1213",
+    "genre": "Dân ca các dân tộc",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Dặn Người Yêu",
+    "singer": "Vàng Thị Mảy",
+    "tone": "Nữ",
+    "code": "LBT-1214",
+    "genre": "Dân ca các dân tộc",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Tình Nghĩa Nắc Na",
+    "singer": "Phùng Văn Muộn",
+    "tone": "Nam",
+    "code": "LBT-1215",
+    "genre": "Dân ca các dân tộc",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Mưa Rơi",
+    "singer": "Thu Phương & Tốp ca nữ Đài Tiếng nói Việt Nam",
+    "tone": "Tốp ca",
+    "code": "LBT-1216",
+    "genre": "Dân ca các dân tộc",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Bình Minh Trên Rẻo Cao",
+    "singer": "Thu Phương",
+    "tone": "Nữ",
+    "code": "LBT-1217",
+    "genre": "Dân ca các dân tộc",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Po Nai",
+    "singer": "Thập Ariya",
+    "tone": "Nam",
+    "code": "LBT-1218",
+    "genre": "Dân ca các dân tộc",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Thei Mai (Ai Đến Phía Xa)",
+    "singer": "Thiên Nữ",
+    "tone": "Nữ",
+    "code": "LBT-1219",
+    "genre": "Dân ca các dân tộc",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Sáng Trong Buôn",
+    "singer": "Nhóm Bazan",
+    "tone": "Tốp ca",
+    "code": "LBT-1220",
+    "genre": "Dân ca các dân tộc",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Khúc Hát Đặt Tên",
+    "singer": "Lê Cát Trọng Lý",
+    "tone": "Nữ",
+    "code": "LBT-1221",
+    "genre": "Dân ca các dân tộc",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Mi Tub Ơi",
+    "singer": "Lê Cát Trọng Lý",
+    "tone": "Nữ",
+    "code": "LBT-1222",
+    "genre": "Dân ca các dân tộc",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Con Sâu Khóc Hoài",
+    "singer": "Lê Cát Trọng Lý",
+    "tone": "Nữ",
+    "code": "LBT-1223",
+    "genre": "Dân ca các dân tộc",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Trong Ngày Gió Trở Trời",
+    "singer": "Lê Cát Trọng Lý",
+    "tone": "Nữ",
+    "code": "LBT-1224",
+    "genre": "Dân ca các dân tộc",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Con Sẽ Là Xanh Bát Ngát",
+    "singer": "Lê Cát Trọng Lý",
+    "tone": "Nữ",
+    "code": "LBT-1225",
+    "genre": "Dân ca các dân tộc",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Võ Đông Sơ (vọng cổ)",
+    "singer": "Mạnh Quỳnh",
+    "tone": "Nam",
+    "code": "LBT-1226",
+    "genre": "Ca cổ",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Trở Lại Bạc Liêu",
+    "singer": "NSƯT Phượng Hằng & Trọng Hữu",
+    "tone": "Song ca",
+    "code": "LBT-1227",
+    "genre": "Ca cổ",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Tân Cổ Con Gái Của Mẹ",
+    "singer": "Phi Nhung & Phượng Liên",
+    "tone": "Song ca",
+    "code": "LBT-1228",
+    "genre": "Ca cổ",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Võ Đông Sơ Bạch Thu Hà",
+    "singer": "Kim Tử Long",
+    "tone": "Nam",
+    "code": "LBT-1229",
+    "genre": "Ca cổ",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Phiên Chợ Sông",
+    "singer": "NSƯT Phượng Hằng & Châu Thanh",
+    "tone": "Song ca",
+    "code": "LBT-1230",
+    "genre": "Ca cổ",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Đẹp Tình Quê Hương",
+    "singer": "NSƯT Phượng Hằng & Châu Thanh",
+    "tone": "Song ca",
+    "code": "LBT-1231",
+    "genre": "Ca cổ",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Gái Nhà Nghèo",
+    "singer": "Thanh Tuấn & Thanh Kim Huệ",
+    "tone": "Song ca",
+    "code": "LBT-1232",
+    "genre": "Ca cổ",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Tân cổ Chàng Là Ai",
+    "singer": "Thanh Tuyền & Ngọc Huyền",
+    "tone": "Song ca",
+    "code": "LBT-1233",
+    "genre": "Ca cổ",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Bông Sim Rừng",
+    "singer": "Trọng Hữu & Thoại Mỹ",
+    "tone": "Song ca",
+    "code": "LBT-1234",
+    "genre": "Ca cổ",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Tân Cổ Đèn Khuya",
+    "singer": "Quang Thành & Ngọc Giàu",
+    "tone": "Song ca",
+    "code": "LBT-1235",
+    "genre": "Ca cổ",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Giấc Ngủ Đầu Nôi",
+    "singer": "Lệ Thủy & Trọng Hữu",
+    "tone": "Song ca",
+    "code": "LBT-1236",
+    "genre": "Ca cổ",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Bến Duyên Lành",
+    "singer": "Lương Tuấn & Mai Thanh Phượng",
+    "tone": "Song ca",
+    "code": "LBT-1237",
+    "genre": "Ca cổ",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Tân cổ áo đẹp nàng dâu",
+    "singer": "Ngọc Huyền & Phượng Vũ",
+    "tone": "Song ca",
+    "code": "LBT-1238",
+    "genre": "Ca cổ",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Tình Thắm Duyên Quê - Tân Cổ",
+    "singer": "Phượng Liên & Hương Lan & Linh Tâm & Hương Thuỷ & Kim Tiểu Long",
+    "tone": "Tốp ca",
+    "code": "LBT-1239",
+    "genre": "Ca cổ",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Nhớ Quê Nghèo",
+    "singer": "NSƯT Phượng Hằng & Châu Thanh",
+    "tone": "Song ca",
+    "code": "LBT-1240",
+    "genre": "Ca cổ",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Sau Lần Hẹn Cuối",
+    "singer": "Lương Tuấn & Ngân Huệ",
+    "tone": "Song ca",
+    "code": "LBT-1241",
+    "genre": "Ca cổ",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Hoa Bất Diệt",
+    "singer": "NSƯT Phượng Hằng & Trọng Hữu",
+    "tone": "Song ca",
+    "code": "LBT-1242",
+    "genre": "Ca cổ",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Tân Cổ Lời Ru Quê Mẹ",
+    "singer": "Bạch Tuyết & Quang Thanh",
+    "tone": "Song ca",
+    "code": "LBT-1243",
+    "genre": "Ca cổ",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Đẹp Mối Tình Quê",
+    "singer": "NSƯT Phượng Hằng & Châu Thanh",
+    "tone": "Song ca",
+    "code": "LBT-1244",
+    "genre": "Ca cổ",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Chút Tình Dạ Cổ Hoài Lang - Vọng Cổ",
+    "singer": "Phượng Liên & Linh Tâm",
+    "tone": "Song ca",
+    "code": "LBT-1245",
+    "genre": "Ca cổ",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Mặt Trời Chân Lý",
+    "singer": "NSƯT Phượng Hằng & Châu Thanh",
+    "tone": "Song ca",
+    "code": "LBT-1246",
+    "genre": "Ca cổ",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Lời Ru",
+    "singer": "Ngọc Giàu",
+    "tone": "Nam",
+    "code": "LBT-1247",
+    "genre": "Ca cổ",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Trăng Nước Mộng Mơ",
+    "singer": "Trọng Hữu & Thanh Thanh Hiền",
+    "tone": "Song ca",
+    "code": "LBT-1248",
+    "genre": "Ca cổ",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Thì Trả Cho Nhau",
+    "singer": "Phượng Liên & Phương Quang",
+    "tone": "Song ca",
+    "code": "LBT-1249",
+    "genre": "Ca cổ",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Thoại Ba Công Chúa",
+    "singer": "Ngọc Giàu",
+    "tone": "Nam",
+    "code": "LBT-1250",
+    "genre": "Ca cổ",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Con Gái Chị Hằng",
+    "singer": "Hương Lan & Phượng Mai & Diệp Lang & Trọng Phúc & Trương Hoàng Long",
+    "tone": "Tốp ca",
+    "code": "LBT-1251",
+    "genre": "Trích đoạn cải lương",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Dệt mộng Hồ Vương",
+    "singer": "Thanh Bạch & Bạch Lê",
+    "tone": "Song ca",
+    "code": "LBT-1252",
+    "genre": "Trích đoạn cải lương",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Đinh Bộ Lĩnh",
+    "singer": "Tiểu Tứ Thiên Ca",
+    "tone": "Nam",
+    "code": "LBT-1253",
+    "genre": "Trích đoạn cải lương",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Giang Sơn & Mỹ Nhân",
+    "singer": "Ngân Tuấn & Thùy Dung",
+    "tone": "Song ca",
+    "code": "LBT-1254",
+    "genre": "Trích đoạn cải lương",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Lương Sơn Bá Chúc Anh Đài",
+    "singer": "Trường Sang & Tuyết Nhung & Thiêng Ngân & Duy Zuno",
+    "tone": "Tốp ca",
+    "code": "LBT-1255",
+    "genre": "Trích đoạn cải lương",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Tình hận thâm cung",
+    "singer": "Ngọc Kiều Oanh",
+    "tone": "Nữ",
+    "code": "LBT-1256",
+    "genre": "Trích đoạn cải lương",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Lưu Kim Đính giải giá Thọ Châu",
+    "singer": "Thanh Bạch & Bạch Lê",
+    "tone": "Song ca",
+    "code": "LBT-1257",
+    "genre": "Trích đoạn cải lương",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Thần Nữ Dâng Ngũ Linh Kỳ",
+    "singer": "Hà Trí Anh & Vân Hà & Thanh Tâm",
+    "tone": "Tốp ca",
+    "code": "LBT-1258",
+    "genre": "Trích đoạn cải lương",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Tình Cậu",
+    "singer": "Vũ Linh & Hồng Phượng",
+    "tone": "Song ca",
+    "code": "LBT-1259",
+    "genre": "Trích đoạn cải lương",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Đường Minh Hoàng Du Nguyệt Điện",
+    "singer": "Khánh Tâm & Vũ Luân",
+    "tone": "Song ca",
+    "code": "LBT-1260",
+    "genre": "Trích đoạn cải lương",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Tống Nhân Tôn - Bàng Quý Phi",
+    "singer": "Thanh Bạch & Bạch Lê",
+    "tone": "Song ca",
+    "code": "LBT-1261",
+    "genre": "Trích đoạn cải lương",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Hòn Vọng Phu",
+    "singer": "Vũ Linh & Hồng Nhung & Hồng Phượng & Vũ Luân & Hữu Quốc",
+    "tone": "Tốp ca",
+    "code": "LBT-1262",
+    "genre": "Trích đoạn cải lương",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Tìm Em Nơi Đâu",
+    "singer": "Lưu Chí Vỹ & Hồng Quyên",
+    "tone": "Song ca",
+    "code": "LBT-1263",
+    "genre": "Trích đoạn cải lương",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Tây Thiên Vũ Khúc",
+    "singer": "Vũ Linh & Long Hồ & Trinh Trinh & Hồng Phượng",
+    "tone": "Tốp ca",
+    "code": "LBT-1264",
+    "genre": "Trích đoạn cải lương",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Máu Nhuộm Sân Chùa",
+    "singer": "Minh Trường & Nhã Thy",
+    "tone": "Song ca",
+    "code": "LBT-1265",
+    "genre": "Trích đoạn cải lương",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Trương Chi Mỵ Nương",
+    "singer": "Ngọc Kiều Oanh & Minh Đức",
+    "tone": "Song ca",
+    "code": "LBT-1266",
+    "genre": "Trích đoạn cải lương",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Bạch Phát Ma Nữ",
+    "singer": "Minh Trường & Nhã Thy & Diễm Kiều",
+    "tone": "Tốp ca",
+    "code": "LBT-1267",
+    "genre": "Trích đoạn cải lương",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Người Đẹp Trong Tranh",
+    "singer": "Linh Tâm & Hữu Nghĩa & Lê Huỳnh & Kiều Oanh",
+    "tone": "Tốp ca",
+    "code": "LBT-1268",
+    "genre": "Trích đoạn cải lương",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Võ Tắc Thiên",
+    "singer": "Minh Trường & Nhã Thy & Khánh Tâm",
+    "tone": "Tốp ca",
+    "code": "LBT-1269",
+    "genre": "Trích đoạn cải lương",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Bà mẹ điên",
+    "singer": "Phi Nhung",
+    "tone": "Nữ",
+    "code": "LBT-1270",
+    "genre": "Trích đoạn cải lương",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Phụng Nghi Đình",
+    "singer": "Kim Tử Long & Tài Linh",
+    "tone": "Song ca",
+    "code": "LBT-1271",
+    "genre": "Trích đoạn cải lương",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Sự Tích Trầu Cau",
+    "singer": "Duy Linh & Quốc Đồng & NSƯT Tuyết Ngân",
+    "tone": "Tốp ca",
+    "code": "LBT-1272",
+    "genre": "Trích đoạn cải lương",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Ánh Đạo Vàng",
+    "singer": "NSƯT Kim Tiểu Long & NSƯT Thoại Mỹ",
+    "tone": "Song ca",
+    "code": "LBT-1273",
+    "genre": "Trích đoạn cải lương",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Lục Vân Tiên Hội Ngộ Kiều Nguyệt Nga",
+    "singer": "Lê Như & Đoàn Minh",
+    "tone": "Tốp ca",
+    "code": "LBT-1274",
+    "genre": "Trích đoạn cải lương",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Tấm lòng của biển",
+    "singer": "Phượng Liên & Ngọc Huyền",
+    "tone": "Song ca",
+    "code": "LBT-1275",
+    "genre": "Trích đoạn cải lương",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Trầu Cau",
+    "singer": "Hợp Ca",
+    "tone": "Tốp ca",
+    "code": "LBT-1276",
+    "genre": "Nhạc tiền chiến",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Biệt Ly",
+    "singer": "Thái Thanh",
+    "tone": "Nữ",
+    "code": "LBT-1277",
+    "genre": "Nhạc tiền chiến",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Chiều",
+    "singer": "Khánh Ly",
+    "tone": "Nữ",
+    "code": "LBT-1278",
+    "genre": "Nhạc tiền chiến",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Nỗi Lòng",
+    "singer": "Duy Khánh",
+    "tone": "Nam",
+    "code": "LBT-1279",
+    "genre": "Nhạc tiền chiến",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Cô Hái Mơ",
+    "singer": "Bùi Lan Hương & Bạch La & Thu Thảo",
+    "tone": "Tốp ca",
+    "code": "LBT-1280",
+    "genre": "Nhạc tiền chiến",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Nhạc Sầu Tương Tư",
+    "singer": "Hà Thanh",
+    "tone": "Nữ",
+    "code": "LBT-1281",
+    "genre": "Nhạc tiền chiến",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Con Thuyền Không Bến",
+    "singer": "Mai Hương",
+    "tone": "Nữ",
+    "code": "LBT-1282",
+    "genre": "Nhạc tiền chiến",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Hẹn Một Ngày Về",
+    "singer": "Kim Tước",
+    "tone": "Nữ",
+    "code": "LBT-1283",
+    "genre": "Nhạc tiền chiến",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Thiên Thai",
+    "singer": "Thái Thanh",
+    "tone": "Nữ",
+    "code": "LBT-1284",
+    "genre": "Nhạc tiền chiến",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Thơ Ngây",
+    "singer": "Sơn Ca",
+    "tone": "Nữ",
+    "code": "LBT-1285",
+    "genre": "Nhạc tiền chiến",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Cô Lái Đò",
+    "singer": "Thanh Vũ",
+    "tone": "Nam",
+    "code": "LBT-1286",
+    "genre": "Nhạc tiền chiến",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Em Tôi",
+    "singer": "Mai Hương",
+    "tone": "Nữ",
+    "code": "LBT-1287",
+    "genre": "Nhạc tiền chiến",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Lạnh Lùng",
+    "singer": "Quỳnh Giao",
+    "tone": "Nữ",
+    "code": "LBT-1288",
+    "genre": "Nhạc tiền chiến",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Dứt Đường Tơ",
+    "singer": "Hoàng Oanh",
+    "tone": "Nữ",
+    "code": "LBT-1289",
+    "genre": "Nhạc tiền chiến",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Em Đến Thăm Anh Một Chiều Mưa",
+    "singer": "Bùi Thiện",
+    "tone": "Nam",
+    "code": "LBT-1290",
+    "genre": "Nhạc tiền chiến",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Đàn Chim Việt",
+    "singer": "Cao Minh",
+    "tone": "Nam",
+    "code": "LBT-1291",
+    "genre": "Nhạc tiền chiến",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Làng Tôi",
+    "singer": "Duy Khánh",
+    "tone": "Nam",
+    "code": "LBT-1292",
+    "genre": "Nhạc tiền chiến",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Suối Mơ",
+    "singer": "Đức Tuấn",
+    "tone": "Nam",
+    "code": "LBT-1293",
+    "genre": "Nhạc tiền chiến",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Em Đi Chùa Hương",
+    "singer": "Thanh Lan",
+    "tone": "Nữ",
+    "code": "LBT-1294",
+    "genre": "Nhạc tiền chiến",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Trương Chi",
+    "singer": "Trần Thái Hòa",
+    "tone": "Nam",
+    "code": "LBT-1295",
+    "genre": "Nhạc tiền chiến",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Tình Nghệ Sĩ",
+    "singer": "Mai Hương",
+    "tone": "Nữ",
+    "code": "LBT-1296",
+    "genre": "Nhạc tiền chiến",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Chuyển Bến",
+    "singer": "Mai Hương",
+    "tone": "Nữ",
+    "code": "LBT-1297",
+    "genre": "Nhạc tiền chiến",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Gửi Gió Cho Mây Ngàn Bay",
+    "singer": "Mai Hương",
+    "tone": "Nữ",
+    "code": "LBT-1298",
+    "genre": "Nhạc tiền chiến",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Gửi Người Em Gái Miền Nam",
+    "singer": "Mai Hương",
+    "tone": "Nữ",
+    "code": "LBT-1299",
+    "genre": "Nhạc tiền chiến",
+    "lyricExcerpt": ""
+  },
+  {
+    "title": "Đường Về Miền Bắc",
+    "singer": "Mai Hương",
+    "tone": "Nữ",
+    "code": "LBT-1300",
+    "genre": "Nhạc tiền chiến",
+    "lyricExcerpt": ""
+  }
+]
