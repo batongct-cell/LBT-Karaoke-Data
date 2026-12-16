@@ -1,4 +1,3 @@
-
 {
   "name": "LBT-Karaoke-Lyrics-Data",
   "version": "1.3",
@@ -11,6 +10,10 @@
     {
       "id": "update_001",
       "file": "updates/update_001.json"
+    },
+    {
+      "id": "update_002",
+      "file": "updates/update_002.json"
     }
   ]
 }
