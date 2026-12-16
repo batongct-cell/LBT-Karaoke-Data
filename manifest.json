@@ -18,6 +18,10 @@
     {
       "id": "update_003",
       "file": "updates/update_003.json"
+    },
+    {
+      "id": "update_004",
+      "file": "updates/update_004.json"
     }
   ]
 }
